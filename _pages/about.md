@@ -74,7 +74,7 @@ My research focuses on computer architecture and hardware–software co-design f
 {% include research_quant.svg %}
 </details>
 <details style="margin:0.8em 0 1.2em;">
-<summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Closing the Utilization Gap</summary>
+<summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Architecture–System Co-Design for LLM Decoding and Agentic Serving</summary>
 {% include research_util.svg %}
 </details>
 

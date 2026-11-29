@@ -55,11 +55,11 @@ An up-to-date publication and citation record is available on my [Google Scholar
 
 # 🔬 My Research
 
-My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems, with an emphasis on LLMs. I co-design compressed representations, accelerator architectures, and serving systems to reduce data movement and improve hardware utilization. My work follows two complementary directions:
+My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems, along two complementary directions: enabling native computation on compressed data, and closing the utilization gap of LLM inference from both the hardware and software sides.
 
-**Compression-aware architecture.** I design architectures that operate natively on sparse and quantized data, from low-bit arithmetic to lookup-based computing, alongside efficient kernels for these emerging formats.
-
-**Co-design for memory-bound LLM decoding.** I develop serving systems that expose more parallelism and architectures that better balance compute and memory. My future work explores unified prefill–decoding architectures for agentic serving, together with systems and compilers for GPUs and emerging accelerators.
+- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#14625F;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">1</span>Compression-aware architectures for sparsity, quantization, and lookup-based computing.
+- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#00539B;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">2</span>Systems, compilers, and kernels for efficient LLM serving on GPUs and emerging accelerators.
+- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#E89923;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">3</span>Architecture–system co-design for memory-bound LLM decoding, toward unified prefill–decoding architectures for agentic serving.
 
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}

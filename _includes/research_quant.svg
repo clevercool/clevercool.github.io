@@ -2,7 +2,7 @@
 <defs><marker id="qa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8A8F98"/></marker><marker id="qb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#012169"/></marker><marker id="qg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#E89923"/></marker></defs>
 <rect x="18" y="4" width="240" height="210" rx="9" fill="#F7F9FC" stroke="#D5DEEC"/>
 <path d="M18,13 a9,9 0 0 1 9,-9 h222 a9,9 0 0 1 9,9 v19 h-240 z" fill="#012169"/>
-<text x="30" y="23" font-size="11.25" font-weight="700" fill="#E89923">01<tspan fill="#fff" dx="7">Numerics</tspan></text>
+<text x="30" y="23" font-size="11.25" font-weight="700" fill="#E89923">01<tspan fill="#fff" dx="7">Arithmetic</tspan></text>
 <text x="30" y="48" text-anchor="start" font-size="8.55" font-weight="400" fill="#8A8F98" font-style="italic">Match the data type to the distribution</text>
 <rect x="32" y="62" width="40" height="12" rx="2" fill="#DCE5F4"/>
 <text x="52" y="71" text-anchor="middle" font-size="7.20" font-weight="700" fill="#012169">INT4</text>

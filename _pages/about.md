@@ -59,7 +59,7 @@ My research focuses on computer architecture and hardware–software co-design f
 
 - <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#14625F;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">1</span>Compression-aware architectures for sparsity, quantization, and lookup-based computing.
 - <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#00539B;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">2</span>Systems, compilers, and kernels for efficient LLM serving on GPUs and emerging accelerators.
-- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#E89923;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">3</span>Architecture–system co-design for memory-bound LLM decoding, toward unified prefill–decoding architectures for agentic serving.
+- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#E89923;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">3</span>Architecture–system co-design for memory-bound LLM decode, toward unified prefill–decode architectures for agentic serving.
 
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}
@@ -74,7 +74,7 @@ My research focuses on computer architecture and hardware–software co-design f
 {% include research_quant.svg %}
 </details>
 <details style="margin:0.8em 0 1.2em;">
-<summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Architecture–System Co-Design for LLM Decoding and Agentic Serving</summary>
+<summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Architecture–System Co-Design for LLM Decode and Agentic Serving</summary>
 {% include research_util.svg %}
 </details>
 

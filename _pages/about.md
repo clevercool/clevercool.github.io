@@ -55,11 +55,11 @@ An up-to-date publication and citation record is available on my [Google Scholar
 
 # 🔬 My Research
 
-My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems, along two complementary directions: making model compression hardware-efficient, and closing the utilization gap of LLM inference from both the software and hardware sides.
+My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems, along two complementary directions: making model compression hardware-efficient, and closing the utilization gap of LLM inference from both the hardware and software sides.
 
-- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#14625F;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">1</span>Hardware-efficient model compression, including sparsity and quantization.
-- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#00539B;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">2</span>Systems and infrastructure for large-scale AI serving.
-- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#E89923;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">3</span>Novel accelerator architectures for memory-bound LLM decoding in agentic workloads.
+- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#14625F;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">1</span>Compression-aware architectures for sparsity and quantization.
+- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#E89923;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">2</span>Architecture–system co-design for LLM decoding and agentic serving.
+- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;border-radius:50%;background:#00539B;color:#fff;font-size:0.8em;font-weight:700;text-align:center;margin-right:0.35em;">3</span>Systems, compilers, and kernels for LLM serving on GPUs and emerging accelerators.
 
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}

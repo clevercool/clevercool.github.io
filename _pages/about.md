@@ -174,7 +174,7 @@ ICCD 2022.
 
 **[15]** ``IEEE CAS-M 2025`` **Cong Guo**, Feng Cheng, Zhixu Du, James Kiessling, Jonathan Ku, Shiyu Li, Ziru Li, Mingyuan Ma, Tergel Molom-Ochir, Benjamin Morris, Haoxuan Shan, Jingwei Sun, Yitu Wang, Chiyue Wei, Xueying Wu, Yuhao Wu, Hao Frank Yang, Jingyang Zhang, Junyao Zhang, Qilin Zheng, Guanglei Zhou, Hai Li, Yiran Chen; [A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models](https://ieeexplore.ieee.org/abstract/document/10876858). In IEEE Circuits and Systems Magazine (CAS-M), 2025. 
 
-**[16]** ``ASPLOS 2024`` **Cong Guo**, Rui Zhang, Jiale Xu, Jingwen Leng, Zihan Liu, Ziyu Huang, Minyi Guo, Hao Wu, Shouren Zhao, Junping Zhao, Ke Zhang; [GMLake: Efficient and Transparent GPU Memory Defragmentation for Large-scale DNN Training with Virtual Memory Stitching](https://arxiv.org/abs/2401.08156). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2024. 
+**[16]** ``ASPLOS 2024`` **Cong Guo**=, Rui Zhang=, Jiale Xu, Jingwen Leng, Zihan Liu, Ziyu Huang, Minyi Guo, Hao Wu, Shouren Zhao, Junping Zhao, Ke Zhang; [GMLake: Efficient and Transparent GPU Memory Defragmentation for Large-scale DNN Training with Virtual Memory Stitching](https://arxiv.org/abs/2401.08156). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2024. 
 
 **[17]** ``IEEE TC 2024`` **Cong Guo**, Fengchen Xue, Jingwen Leng, Yuxian Qiu, Yue Guan, Weihao Cui, Quan Chen, Minyi Guo; [Accelerating Sparse DNNs Based on Tiled GEMM](https://arxiv.org/abs/2402.10876). In IEEE Transactions on Computers (TC), 2024.
 

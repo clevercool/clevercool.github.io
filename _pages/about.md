@@ -256,7 +256,7 @@ ICCD 2022.
 - *2026.11*, "New Architectural Opportunities for LLM Quantization." ICCAD 2026 Workshop on Memory-Centric Computing for LLM Inference, San Jose, CA. [[Slides]](/files/CongGuo_New_Architectural_Opportunities_for_LLM_Quantization.pdf)
 - *2026.11*, "Where Quantization Architecture Goes Next: Co-Designing Data Types and Hardware for LLM Inference." MTIA TED Talk, Meta, Menlo Park, CA.
 - *2026.09*, "Where Quantization Architecture Goes Next: Co-Designing Data Types and Hardware for LLM Inference." AI and Systems Co-Design Organization, Meta, Menlo Park, CA.
-- *2025.04*, "Unlocking New Opportunities in Quantization and Sparsity Co-Design for Large Language Models." Athena Seminar Series, NSF AI Institute for Edge Computing and Systems (Athena), Duke University, Durham, NC.
+- *2025.04*, "Unlocking New Opportunities in Quantization and Sparsity Co-Design for Large Language Models." Athena Seminar Series, NSF AI Institute for Edge Computing Leveraging Next Generation Networks (Athena), Duke University, Durham, NC.
 - *2025.03*, "Unlocking New Opportunities in Quantization and Sparsity Co-Design for Large Language Models." Computer Science Seminar, North Carolina State University, Raleigh, NC.
 - *2024.04*, "Accelerating Sparse DNNs with Structured Sparsity." ASPLOS 2024 Tutorial: *Amanda: Unified Instrumentation Framework for Deep Neural Networks*, La Jolla, CA.
 - *2023.08*, "Challenges and Opportunities of Large Language Model Quantization for Computer Architecture." Forum for Outstanding Young Scholars and Ph.D. Students in Computer Architecture, CCF ACA 2023, Nanchang, China.

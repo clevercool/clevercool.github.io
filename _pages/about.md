@@ -48,18 +48,19 @@ redirect_from:
 📮 <b>Contact:</b> <a href="mailto:congguo.ai@gmail.com">congguo.ai@gmail.com</a> — please use this address for all correspondence. My previous institutional email is no longer in use.
 </div> -->
 
-I am a Visiting Research Scientist at **Meta** (Menlo Park, CA). Previously, I was a Postdoctoral Associate in the Department of Electrical and Computer Engineering at Duke University, working with Prof. Yiran Chen and Prof. Hai (Helen) Li. I received my Ph.D. in Computer Science from Shanghai Jiao Tong University in 2023, supervised by Prof. Jingwen Leng.
+I am a Visiting Research Scientist at **Meta** (Menlo Park, CA). Previously, I was a Postdoctoral Associate in the Department of Electrical and Computer Engineering at Duke University, working with Prof. Yiran Chen and Prof. Hai (Helen) Li. I received my Ph.D. in Computer Science from Shanghai Jiao Tong University in 2023, supervised by Prof. Jingwen Leng. **I am on the 2026–27 academic job market.**
 
-I have authored 43 peer-reviewed publications, including 20 papers at HPCA, ISCA, ASPLOS, and MICRO. Of these 20 papers, 13 list me as a first or corresponding author. My work has received Best Paper nominations at HPCA 2026 and ASPLOS 2026, and an IEEE Micro Top Picks Honorable Mention for 2022.
+I have authored 43 peer-reviewed publications, 23 as first or corresponding author, including 20 papers at HPCA, ISCA, ASPLOS, and MICRO (13 as first or corresponding author). My work has received Best Paper nominations at HPCA 2026 and ASPLOS 2026, and an IEEE Micro Top Picks Honorable Mention for 2022.
 An up-to-date publication and citation record is available on my [Google Scholar](https://scholar.google.com/citations?user=r3IEwrgAAAAJ) <a href='https://scholar.google.com/citations?user=r3IEwrgAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
 
 # 🔬 My Research
 
-My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems, along two complementary directions: enabling native computation on compressed data, and closing the utilization gap in LLM inference from both the hardware and software sides.
+My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems. Models are outgrowing hardware, and LLM decoding leaves most of an accelerator's compute idle; I address these two problems along two complementary directions:
 
-- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#E89923;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">1</span>Compression-aware architectures for sparsity, quantization, and lookup-based computing.
-- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#012169;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">2</span>Architecture–system co-design for memory-bound LLM decoding, toward unified prefill–decode architectures for agentic serving.
-- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#012169;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">3</span>Systems, compilers, and kernels for efficient LLM serving on GPUs and emerging accelerators.
+- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#E89923;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">1</span>**Compression-aware architecture**: hardware that computes natively on compressed data, with lightweight decoders and encoders around the compute units for sparsity, quantization, and lookup-based computing.
+- **Co-design for memory-bound LLM decoding**: closing the utilization gap from both ends of the stack.
+  - <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#012169;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">2</span>*Bottom-up*: compute and memory organizations matched to decode, toward unified prefill–decode architectures for agentic serving.
+  - <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#012169;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">3</span>*Top-down*: serving systems, compilers, and kernels that expose more parallelism on GPUs and emerging accelerators.
 
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}
@@ -81,28 +82,28 @@ My research focuses on computer architecture and hardware–software co-design f
 # 🔥 News
 - *2026.11*: &nbsp;🎤 Gave an invited talk, "New Architectural Opportunities for LLM Quantization," at the **ICCAD 2026** Workshop on Memory-Centric Computing for LLM Inference, San Jose, CA. [[Slides]](/files/CongGuo_New_Architectural_Opportunities_for_LLM_Quantization.pdf)
 - *2026.11*: &nbsp;🏆 With 8 HPCA papers, I will be inducted into the **HPCA Hall of Fame** at **HPCA 2027**.
-- *2026.11*: &nbsp;🎉🎉🎉 Three papers were accepted to **HPCA 2027**.
+- *2026.11*: &nbsp;🎉🎉🎉 Three papers were accepted to **HPCA 2027**: *Duet* (harmonizing compute and memory demands for LLM decoding), *DyCache* (adaptive context-state cache for dynamic sparse LLM inference), and *Emulating Tensor-Core Numerics for Reproducible Low-Bit LLM Inference*.
 - *2026.08*: &nbsp;🎉 Joined [**Meta**](https://aisystemcodesign.github.io/) as a Visiting Research Scientist (Menlo Park, CA)!
-- *2026.07*: &nbsp;🎉 One paper was accepted to **ASPLOS 2027**.
+- *2026.07*: &nbsp;🎉 *Vortex* (bridging extreme compression and efficient LLM inference) was accepted to **ASPLOS 2027**.
 - *2026.07*: &nbsp;🏛️ Serving as **Publicity Co-Chair** for [HPCA 2027](https://conf.researchr.org/committee/hpca-2027/hpca-2027-organizing-committee).
-- *2026.07*: &nbsp;🎉 One paper was accepted to **MICRO 2026**.
-- *2026.03*: &nbsp;🎉 One paper was accepted to **ISCA 2026**.
+- *2026.07*: &nbsp;🎉 *Gossamer* (constant-budget KV cache compression for reasoning LLMs) was accepted to **MICRO 2026**.
+- *2026.03*: &nbsp;🎉 *EVA* (vector quantization architecture for LLM decoding) was accepted to **ISCA 2026**.
 
 <details markdown="1">
 <summary style="cursor:pointer;font-weight:700;color:#012169;margin:0.4em 0;">Earlier News</summary>
 
 - *2026.03*: &nbsp;🔥 Our ASPLOS 2026 paper (*M2XFP*) was **nominated** for Best Paper.
-- *2026.02*: &nbsp;🎉🎉 Two papers were accepted to **DAC 2026**.
-- *2026.01*: &nbsp;🎉 One paper was accepted to **ICLR 2026**.
+- *2026.02*: &nbsp;🎉🎉 Two papers were accepted to **DAC 2026**: *FlashFPS* and *eLLM*.
+- *2026.01*: &nbsp;🎉 *DPad* (efficient diffusion language models with suffix dropout) was accepted to **ICLR 2026**.
 - *2026.01*: &nbsp;🔥 Our HPCA 2026 paper (*Focus*) was **nominated** for Best Paper (one of four nominees, 4/119 accepted).
-- *2025.11*: &nbsp;🎉🎉 Two papers were accepted to **HPCA 2026**.
+- *2025.11*: &nbsp;🎉🎉 Two papers were accepted to **HPCA 2026**: *Focus* (streaming concentration for vision-language models) and *FractalCloud* (large-scale point cloud processing).
 - *2025.10*: &nbsp;🎉 Nominated for the **2025 Outstanding Postdoc Award at Duke University**.
-- *2025.09*: &nbsp;🎉 One paper was accepted to **ASP-DAC 2026**.
-- *2025.03*: &nbsp;🎉🎉🎉 Three papers were accepted to **ISCA 2025**.
-- *2024.11*: &nbsp;🎉🎉🎉 Three papers were accepted to **HPCA 2025**.
+- *2025.09*: &nbsp;🎉 *Platinum* (LUT-based accelerator for low-bit matrix multiplication) was accepted to **ASP-DAC 2026**.
+- *2025.03*: &nbsp;🎉🎉🎉 Three papers were accepted to **ISCA 2025**: *Transitive Array*, *Phi*, and *Ecco*.
+- *2024.11*: &nbsp;🎉🎉🎉 Three papers were accepted to **HPCA 2025**: *Prosperity*, *VQ-LLM*, and *MANT*.
 - *2024.03*: &nbsp;🎉 I received the [**2023 Shanghai Jiao Tong University Outstanding Doctoral Dissertation Award**](https://www.gs.sjtu.edu.cn/yxbslw?year_id=187#anchor)  
   (15 recipients university-wide, <1% per year; 2023年度上海交通大学优秀博士学位论文，全校共15人).
-- *2023.11*: &nbsp;🎉🎉 Two papers were accepted to **ASPLOS 2024**.
+- *2023.11*: &nbsp;🎉🎉 Two papers were accepted to **ASPLOS 2024**: *GMLake* and *JUNO*.
 
 </details>
 
@@ -131,7 +132,7 @@ ICCD 2022.
 
 
 
-## Selected Publications
+## First-Author and Corresponding-Author Publications
 <small>*: Corresponding Author; =: Equal Contribution</small>
 
 
@@ -262,6 +263,18 @@ ICCD 2022.
 - *2023.08*, "Challenges and Opportunities of Large Language Model Quantization for Computer Architecture." Forum for Outstanding Young Scholars and Ph.D. Students in Computer Architecture, CCF ACA 2023, Nanchang, China.
 - *2020.07*, "Balancing Efficiency and Flexibility for DNN Acceleration via Temporal GPU-Systolic Array Integration." DAC Young Fellows Program, 57th Design Automation Conference (DAC 2020), Virtual.
 
+# 🧑‍🏫 Teaching and Mentoring
+
+**Research Mentoring**
+
+Since 2022, as a senior Ph.D. student at Shanghai Jiao Tong University and then as a postdoc at Duke University, I have been the day-to-day research mentor for **15 students, including 6 Ph.D. students**. Together we have published **19 papers, 13 of them at ISCA, MICRO, HPCA, and ASPLOS**. Former mentees have gone on to Ph.D. programs at MIT, Princeton, Tsinghua, SJTU, and Duke, and to industry positions at Google and Moonshot AI.
+
+**Teaching**
+- *2024.04*, Tutorial Speaker, ASPLOS 2024 Tutorial: *Amanda: Unified Instrumentation Framework for Deep Neural Networks*, La Jolla, CA.
+- *2019 Spring*, Teaching Assistant, [Embedded System Principle and Practice](https://www.cs.sjtu.edu.cn/~leng-jw/teach/spring2019.html), Shanghai Jiao Tong University (Instructor: Prof. Jingwen Leng).
+- *2018 Summer*, Teaching Assistant, Introduction to Computing, summer course taught by Prof. Yale N. Patt (UT Austin) at Shanghai Jiao Tong University.
+- *2018 Spring*, Teaching Assistant, [Embedded System Principle and Practice](https://www.cs.sjtu.edu.cn/~leng-jw/teach/spring2018.html), Shanghai Jiao Tong University (Instructor: Prof. Jingwen Leng).
+
 # 👔 Academic Service
 
 **Journal Reviewer**
@@ -299,9 +312,3 @@ ICCD 2022.
 - *2017.09 - 2020.03*, M.E. in Computer Technology, Department of Computer Science and Engineering, Shanghai Jiao Tong University.
 - *2012.09 - 2016.06*, B.S. in Computer Science, College of Computer Science and Software Engineering, Shenzhen University.
 
-<!--
-# 🧑‍🏫 Teaching
-- *Spring 2019*, Teaching Assistant, [Embedded System Principle and Practice](https://www.cs.sjtu.edu.cn/~leng-jw/teach/spring2019.html), Shanghai Jiao Tong University (Instructor: Prof. Jingwen Leng).
-- *Summer 2018*, Teaching Assistant, Introduction to Computing, summer course taught by Prof. Yale N. Patt (UT Austin) at Shanghai Jiao Tong University.
-- *Spring 2018*, Teaching Assistant, [Embedded System Principle and Practice](https://www.cs.sjtu.edu.cn/~leng-jw/teach/spring2018.html), Shanghai Jiao Tong University (Instructor: Prof. Jingwen Leng).
--->

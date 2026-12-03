@@ -60,7 +60,7 @@ My research advances **hardware–software co-design for efficient AI systems**,
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}
 </div>
-<p style="font-size:0.78em;line-height:1.5;color:#475569;margin:-0.4em 0 1em;"><b>Growth per 2 years</b> (compound average): LLM parameters, BERT-Large (340M, 2018) to Kimi K2 (1T, 2025); GPU compute and memory, NVIDIA V100 (2017) to B300 (2025), per-GPU peak compute and HBM capacity.<br>* Autoregressive decoding at small batch sizes, where each step streams the full model and KV cache through memory (<a href="https://arxiv.org/abs/2306.06000">Jin et al., NeurIPS 2023</a>).</p>
+<p style="font-size:0.78em;line-height:1.5;color:#475569;margin:-0.4em 0 1em;"><b>Growth per 2 years</b> (compound average): LLM parameters, BERT-Large (340M, 2018) to Kimi K2 (1T, 2025); compute and memory, NVIDIA V100 (2017) to B300 (2025), per-GPU peak compute and HBM capacity.<br><b>&lt;1% compute utilization</b> (small batch sizes): autoregressive decoding, where each step streams the full model and KV cache through memory (<a href="https://arxiv.org/abs/2306.06000">Jin et al., NeurIPS 2023</a>).</p>
 
 **<span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#C77C12;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.3em;">1</span><span style="color:#C77C12;">Compression-aware architecture</span> — addressing the <span style="color:#C77C12;">scaling gap</span>.**  
 AI models place growing demands on compute and memory that hardware scaling alone cannot meet. I co-design sparse and quantized representations with hardware and software execution to reduce storage, data movement, and computation, including native computation on compressed data.
@@ -72,10 +72,6 @@ Autoregressive decoding poorly matches massively parallel hardware. I address th
 - **Bottom-up:** Design hardware around the workload's compute and memory demands, toward unified prefill–decode architectures for agentic serving.
 
 <details style="margin:1.2em 0 0.8em;">
-<summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Long-Term Vision: Compression Co-Processor</summary>
-<p>A lightweight engine of decoders and encoders placed beside the main compute units, so that sparse and quantized data flow at full speed and the accelerator can compute natively on compressed representations.</p>
-</details>
-<details style="margin:0.8em 0 0.8em;">
 <summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Sparsity Timeline</summary>
 {% include research_sparsity.svg %}
 </details>

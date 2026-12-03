@@ -62,10 +62,10 @@ My research advances **hardware–software co-design for efficient, scalable AI 
 
 I address these gaps through two complementary directions:
 
-**1. Compression-aware architecture — addressing the <span style="color:#C77C12;">scaling gap</span>.**  
+**1. <span style="color:#C77C12;">Compression-aware architecture</span> — addressing the <span style="color:#C77C12;">scaling gap</span>.**  
 Co-design sparse and quantized representations with their execution to reduce storage, data movement, and computation, including native computation on compressed data.
 
-**2. Co-design for memory-bound LLM decoding — addressing the <span style="color:#1F5FBF;">structural gap</span>.**
+**2. <span style="color:#1F5FBF;">Co-design for memory-bound LLM decoding</span> — addressing the <span style="color:#1F5FBF;">structural gap</span>.**
 
 - **Top-down:** Adapt software to hardware by expanding parallelism through serving systems, compilers, kernels, and parallel decoding.
 - **Bottom-up:** Adapt hardware to the workload's compute and memory demands, toward unified prefill–decode architectures for agentic serving.
@@ -73,7 +73,7 @@ Co-design sparse and quantized representations with their execution to reduce st
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}
 </div>
-<p style="font-size:0.78em;line-height:1.5;color:#475569;margin:-0.4em 0 1em;"><b style="color:#C77C12;">Scaling gap:</b> every two years, LLM parameters grow by about <span style="color:#E5484D;font-weight:700;">10×</span> (340M in BERT to 1T in Kimi K2), while flagship GPU compute grows by about <span style="color:#E5484D;font-weight:700;">2.3×</span> and memory by about <span style="color:#E5484D;font-weight:700;">2×</span> (NVIDIA V100 to B300, per-GPU peak and HBM capacity). Unlike the classic memory wall, where processors outpace memory, models now outpace both. <b style="color:#1F5FBF;">Structural gap:</b> each decoding step streams the full model and a growing KV cache through memory, so at small batch sizes LLM decoding can use <span style="color:#E5484D;font-weight:700;">less than 1%</span> of peak GPU compute (<a href="https://arxiv.org/abs/2306.06000">Jin et al., NeurIPS 2023</a>).</p>
+<p style="font-size:0.78em;line-height:1.5;color:#475569;margin:-0.4em 0 1em;"><b style="color:#C77C12;">Scaling gap:</b> every two years, LLM parameters grow by about <span style="color:#E5484D;font-weight:700;">10×</span> (340M in BERT to 1T in Kimi K2), while flagship GPU compute grows by about <span style="color:#E5484D;font-weight:700;">2.3×</span> and memory by about <span style="color:#E5484D;font-weight:700;">2×</span> (NVIDIA V100 to B300, per-GPU peak and HBM capacity). Unlike the classic memory wall, where processors outpace memory, models now outpace both.<br><b style="color:#1F5FBF;">Structural gap:</b> each decoding step streams the full model and a growing KV cache through memory, so at small batch sizes LLM decoding can use <span style="color:#E5484D;font-weight:700;">less than 1%</span> of peak GPU compute (<a href="https://arxiv.org/abs/2306.06000">Jin et al., NeurIPS 2023</a>).</p>
 
 <details style="margin:0.8em 0 0.8em;">
 <summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Looking Ahead</summary>

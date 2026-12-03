@@ -34,7 +34,7 @@
 <rect x="285.0" y="187" width="230" height="40" rx="9" fill="#EEF4FB" stroke="#012169" stroke-width="1.2"/>
 <text x="400" y="205" text-anchor="middle" font-size="10.80" font-weight="700" fill="#1F5FBF">Hardware: Balance Compute and Memory</text>
 <text x="400" y="220" text-anchor="middle" font-size="9.00" fill="#334155">Bottom-up: adapt hardware to LLM inference</text>
-<text x="400" y="182.5" text-anchor="middle" font-size="9.45" font-weight="600" fill="#1E293B" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#1F5FBF">Utilization Gap:</tspan> limited compute utilization during decoding</text>
+<text x="400" y="182.5" text-anchor="middle" font-size="9.45" font-weight="600" fill="#1E293B" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#1F5FBF">Structural Gap:</tspan> limited compute utilization during decoding</text>
 <text x="400" y="163" text-anchor="middle" font-size="9.45" font-style="italic" font-weight="700" fill="#C77C12" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Compute on Compressed Data</text>
 </g>
 </svg>

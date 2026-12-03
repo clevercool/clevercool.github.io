@@ -55,7 +55,7 @@ An up-to-date publication and citation record is available on my [Google Scholar
 
 # 🔬 My Research
 
-My research advances **hardware–software co-design for efficient AI systems**, addressing two gaps between AI models and hardware: the **<span style="color:#C77C12;">scaling gap</span>** and the **<span style="color:#1F5FBF;">structural gap</span>**.
+My research advances **hardware–software co-design for efficient AI systems**, addressing two gaps between AI models and hardware: the **<span style="color:#C77C12;">scaling gap</span>**, as models outgrow hardware's compute and memory, and the **<span style="color:#1F5FBF;">structural gap</span>**, as token-by-token decoding underuses massively parallel hardware.
 
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}

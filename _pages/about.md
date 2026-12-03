@@ -64,13 +64,13 @@ My research advances **hardware–software co-design for efficient AI systems**,
 
 <p><b><span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#C77C12;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.3em;">1</span><span style="color:#C77C12;">Compression-aware architecture</span> — addressing the <span style="color:#C77C12;">scaling gap</span>.</b></p>
 <ul>
-<li><b>Sparsity:</b> Co-design sparse representations and execution to reduce computation and data movement.
+<li><b>Sparsity:</b> Exploit sparsity to reduce computation and data movement.
 <details style="margin:0.3em 0 0.6em;">
 <summary style="cursor:pointer;font-weight:700;color:#012169;font-size:0.92em;margin:0.2em 0;">Sparsity Timeline</summary>
 {% include research_sparsity.svg %}
 </details>
 </li>
-<li><b>Quantization:</b> Co-design low-bit representations and execution, including native low-bit and lookup-based computing.
+<li><b>Quantization:</b> Match low-bit representations to efficient arithmetic and lookup-based execution.
 <details style="margin:0.3em 0 0.6em;">
 <summary style="cursor:pointer;font-weight:700;color:#012169;font-size:0.92em;margin:0.2em 0;">Quantization Generations</summary>
 {% include research_quant.svg %}

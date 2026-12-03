@@ -48,7 +48,7 @@ redirect_from:
 📮 <b>Contact:</b> <a href="mailto:congguo.ai@gmail.com">congguo.ai@gmail.com</a> — please use this address for all correspondence. My previous institutional email is no longer in use.
 </div> -->
 
-I am a Visiting Research Scientist at **Meta** (Menlo Park, CA). Previously, I was a Postdoctoral Associate in the Department of Electrical and Computer Engineering at Duke University, working with Prof. Yiran Chen and Prof. Hai (Helen) Li. I received my Ph.D. in Computer Science from Shanghai Jiao Tong University in 2023, supervised by Prof. Jingwen Leng. **I am on the 2026–27 academic job market.**
+I am a Visiting Research Scientist at **Meta** (Menlo Park, CA). Previously, I was a Postdoctoral Associate in the Department of Electrical and Computer Engineering at Duke University, working with Prof. Yiran Chen and Prof. Hai (Helen) Li. I received my Ph.D. in Computer Science from Shanghai Jiao Tong University in 2023, supervised by Prof. Jingwen Leng. **I am on the 2026–2027 academic job market, seeking tenure-track faculty positions in computer architecture, AI systems, and hardware–software co-design.**
 
 I have authored 43 peer-reviewed publications, 23 as first or corresponding author, including 20 papers at HPCA, ISCA, ASPLOS, and MICRO (13 as first or corresponding author). My work has received Best Paper nominations at HPCA 2026 and ASPLOS 2026, and an IEEE Micro Top Picks Honorable Mention for 2022.
 An up-to-date publication and citation record is available on my [Google Scholar](https://scholar.google.com/citations?user=r3IEwrgAAAAJ) <a href='https://scholar.google.com/citations?user=r3IEwrgAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
@@ -57,10 +57,10 @@ An up-to-date publication and citation record is available on my [Google Scholar
 
 My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems. Models are outgrowing hardware, and LLM decoding leaves most of an accelerator's compute idle; I address these two problems along two complementary directions:
 
-- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#E89923;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">1</span>**Compression-aware architecture**: hardware that computes natively on compressed data, with lightweight decoders and encoders around the compute units for sparsity, quantization, and lookup-based computing.
+- **Compression-aware architecture**: hardware that computes natively on compressed data, with lightweight decoders and encoders around the compute units for sparsity, quantization, and lookup-based computing.
 - **Co-design for memory-bound LLM decoding**: closing the utilization gap from both ends of the stack.
-  - <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#012169;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">2</span>*Bottom-up*: compute and memory organizations matched to decode, toward unified prefill–decode architectures for agentic serving.
-  - <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#012169;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">3</span>*Top-down*: serving systems, compilers, and kernels that expose more parallelism on GPUs and emerging accelerators.
+  - *Bottom-up*: compute and memory organizations matched to decode, toward unified prefill–decode architectures for agentic serving.
+  - *Top-down*: serving systems, compilers, and kernels that expose more parallelism on GPUs and emerging accelerators.
 
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}
@@ -272,7 +272,7 @@ Since 2022, as a senior Ph.D. student at Shanghai Jiao Tong University and then 
 **Teaching**
 - *2024.04*, Tutorial Speaker, ASPLOS 2024 Tutorial: *Amanda: Unified Instrumentation Framework for Deep Neural Networks*, La Jolla, CA.
 - *2019 Spring*, Teaching Assistant, [Embedded System Principle and Practice](https://www.cs.sjtu.edu.cn/~leng-jw/teach/spring2019.html), Shanghai Jiao Tong University (Instructor: Prof. Jingwen Leng).
-- *2018 Summer*, Teaching Assistant, Introduction to Computing, summer course taught by Prof. Yale N. Patt (UT Austin) at Shanghai Jiao Tong University.
+- *2018 Summer*, Teaching Assistant, [Introduction to Computing](http://epcc.sjtu.edu.cn/en/schedule/446), summer course taught by Prof. Yale N. Patt (UT Austin) at Shanghai Jiao Tong University.
 - *2018 Spring*, Teaching Assistant, [Embedded System Principle and Practice](https://www.cs.sjtu.edu.cn/~leng-jw/teach/spring2018.html), Shanghai Jiao Tong University (Instructor: Prof. Jingwen Leng).
 
 # 👔 Academic Service

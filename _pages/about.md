@@ -55,35 +55,26 @@ An up-to-date publication and citation record is available on my [Google Scholar
 
 # 🔬 My Research
 
-My research advances **hardware–software co-design for efficient, scalable AI systems**, addressing two gaps between AI models and hardware:
-
-- **<span style="color:#C77C12;">Scaling gap:</span>** AI models outgrow hardware's compute and memory capacity.
-- **<span style="color:#1F5FBF;">Structural gap:</span>** Autoregressive decoding poorly matches massively parallel hardware.
-
-I address these gaps through two complementary directions:
-
-**1. <span style="color:#C77C12;">Compression-aware architecture</span> — addressing the <span style="color:#C77C12;">scaling gap</span>.**  
-Co-design sparse and quantized representations with their execution to reduce storage, data movement, and computation, including native computation on compressed data.
-
-**2. <span style="color:#1F5FBF;">Co-design for memory-bound LLM decoding</span> — addressing the <span style="color:#1F5FBF;">structural gap</span>.**
-
-- **Top-down:** Adapt software to hardware by expanding parallelism through serving systems, compilers, kernels, and parallel decoding.
-- **Bottom-up:** Adapt hardware to the workload's compute and memory demands, toward unified prefill–decode architectures for agentic serving.
+My research advances **hardware–software co-design for efficient AI systems**, addressing two gaps between AI models and hardware: the **<span style="color:#C77C12;">scaling gap</span>** and the **<span style="color:#1F5FBF;">structural gap</span>**.
 
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}
 </div>
-<p style="font-size:0.78em;line-height:1.5;color:#475569;margin:-0.4em 0 1em;"><b style="color:#C77C12;">Scaling gap:</b> every two years, LLM parameters grow by about <span style="color:#E5484D;font-weight:700;">10×</span> (340M in BERT to 1T in Kimi K2), while flagship GPU compute grows by about <span style="color:#E5484D;font-weight:700;">2.3×</span> and memory by about <span style="color:#E5484D;font-weight:700;">2×</span> (NVIDIA V100 to B300, per-GPU peak and HBM capacity). Unlike the classic memory wall, where processors outpace memory, models now outpace both.<br><b style="color:#1F5FBF;">Structural gap:</b> each decoding step streams the full model and a growing KV cache through memory, so at small batch sizes LLM decoding can use <span style="color:#E5484D;font-weight:700;">less than 1%</span> of peak GPU compute (<a href="https://arxiv.org/abs/2306.06000">Jin et al., NeurIPS 2023</a>).</p>
+<p style="font-size:0.78em;line-height:1.5;color:#475569;margin:-0.4em 0 1em;"><b>Growth per 2 years</b> (compound average): LLM parameters, BERT-Large (340M, 2018) to Kimi K2 (1T, 2025); GPU compute and memory, NVIDIA V100 (2017) to B300 (2025), per-GPU peak compute and HBM capacity.<br>* Autoregressive decoding at small batch sizes, where each step streams the full model and KV cache through memory (<a href="https://arxiv.org/abs/2306.06000">Jin et al., NeurIPS 2023</a>).</p>
 
-<details style="margin:0.8em 0 0.8em;">
-<summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Looking Ahead</summary>
-<ul>
-<li><b>Compression co-processor:</b> a lightweight engine of decoders and encoders beside the main compute units, so that sparse and quantized data flow at full speed.</li>
-<li><b>Unified prefill–decode architectures for agentic serving:</b> hardware that matches the shifting compute and memory demands of multi-step agent workloads.</li>
-</ul>
+**<span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#C77C12;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.3em;">1</span><span style="color:#C77C12;">Compression-aware architecture</span> — addressing the <span style="color:#C77C12;">scaling gap</span>.**  
+AI models place growing demands on compute and memory that hardware scaling alone cannot meet. I co-design sparse and quantized representations with hardware and software execution to reduce storage, data movement, and computation, including native computation on compressed data.
+
+**<span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#1F5FBF;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.3em;">2</span><span style="color:#1F5FBF;">Co-design for memory-bound LLM decoding</span> — addressing the <span style="color:#1F5FBF;">structural gap</span>.**  
+Autoregressive decoding poorly matches massively parallel hardware. I address this mismatch from both directions:
+
+- **Top-down:** Expand useful parallelism through serving systems, compilers, kernels, and parallel decoding.
+- **Bottom-up:** Design hardware around the workload's compute and memory demands, toward unified prefill–decode architectures for agentic serving.
+
+<details style="margin:1.2em 0 0.8em;">
+<summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Long-Term Vision: Compression Co-Processor</summary>
+<p>A lightweight engine of decoders and encoders placed beside the main compute units, so that sparse and quantized data flow at full speed and the accelerator can compute natively on compressed representations.</p>
 </details>
-
-
 <details style="margin:0.8em 0 0.8em;">
 <summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Sparsity Timeline</summary>
 {% include research_sparsity.svg %}

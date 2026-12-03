@@ -55,12 +55,17 @@ An up-to-date publication and citation record is available on my [Google Scholar
 
 # 🔬 My Research
 
-My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems. Models are outgrowing hardware, and LLM decoding leaves most of an accelerator's compute idle; I address these two problems along two complementary directions:
+My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems. It starts from two gaps between AI models and the hardware that runs them:
 
-- **Compression-aware architecture**: hardware that computes natively on compressed data, with lightweight decoders and encoders around the compute units for sparsity, quantization, and lookup-based computing.
-- **Co-design for memory-bound LLM decoding**: closing the utilization gap from both ends of the stack.
-  - *Bottom-up*: compute and memory organizations matched to decode, toward unified prefill–decode architectures for agentic serving.
-  - *Top-down*: serving systems, compilers, and kernels that expose more parallelism on GPUs and emerging accelerators.
+- **Gap 1, the scaling gap: models outgrow hardware.** Every two years, LLM parameters grow by about 410×, while compute grows by about 3× and memory by about 2×. Unlike the classic memory wall, where processors outpace memory, models now outpace both compute and memory, so hardware scaling alone cannot keep up.
+- **Gap 2, the structural gap: sequential models meet parallel hardware.** LLM decoding generates one token at a time and is memory-bound, while GPUs and accelerators are built for massively parallel compute. As a result, LLM decoding can use less than 1% of a GPU's compute.
+
+I close these gaps along two orthogonal and complementary lines:
+
+- **Compression-aware architecture** (for the scaling gap): compress models and data so that the same hardware stores, moves, and computes on far less, through sparsity and quantization, and decompress them or compute on them natively next to the compute units. Its long-term form is a compression co-processor beside the main compute engine.
+- **Co-design for memory-bound LLM decoding** (for the structural gap): adapt each side of the stack to the other.
+  - *Top-down*: software expands parallelism to fit the hardware, through serving systems, compilers, kernels, and parallel decoding.
+  - *Bottom-up*: hardware fits both compute and memory demands, so that memory and compute complement each other, toward unified prefill–decode architectures for agentic serving.
 
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}
@@ -75,7 +80,7 @@ My research focuses on computer architecture and hardware–software co-design f
 {% include research_quant.svg %}
 </details>
 <details style="margin:0.8em 0 1.2em;">
-<summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Architecture–System Co-Design for LLM Decoding and Agentic Serving</summary>
+<summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Co-Design for Memory-Bound LLM Decoding and Agentic Serving</summary>
 {% include research_util.svg %}
 </details>
 

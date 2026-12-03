@@ -58,8 +58,8 @@ An up-to-date publication and citation record is available on my [Google Scholar
 My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems, along two complementary directions: enabling native computation on compressed data, and closing the utilization gap in LLM inference from both the hardware and software sides.
 
 - <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#E89923;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">1</span>Compression-aware architectures for sparsity, quantization, and lookup-based computing.
-- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#00539B;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">2</span>Architecture–system co-design for memory-bound LLM decoding, toward unified prefill–decode architectures for agentic serving.
-- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#00539B;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">3</span>Systems, compilers, and kernels for efficient LLM serving on GPUs and emerging accelerators.
+- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#012169;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">2</span>Architecture–system co-design for memory-bound LLM decoding, toward unified prefill–decode architectures for agentic serving.
+- <span style="display:inline-block;width:1.25em;height:1.25em;line-height:1.25em;vertical-align:0.1em;border-radius:50%;background:#012169;color:#fff;font-size:0.68em;font-weight:700;text-align:center;margin-right:0.25em;">3</span>Systems, compilers, and kernels for efficient LLM serving on GPUs and emerging accelerators.
 
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}

@@ -55,23 +55,30 @@ An up-to-date publication and citation record is available on my [Google Scholar
 
 # 🔬 My Research
 
-My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems. It starts from two gaps between AI models and the hardware that runs them:
+I design computer architectures and systems for efficient, scalable AI. My research addresses two gaps between AI models and hardware: the **scaling gap**, as models place increasing demands on compute and memory, and the **utilization gap**, as autoregressive decoding struggles to exploit massively parallel hardware.
 
-- **Gap 1, the scaling gap: models outgrow hardware.** Every two years, LLM parameters grow by about 10× (from 340M in BERT to 1T in Kimi K2), while flagship GPU compute grows by about 2.3× and memory by about 2× (V100 to B300). Unlike the classic memory wall, where processors outpace memory, models now outpace both compute and memory, so hardware scaling alone cannot keep up.
-- **Gap 2, the structural gap: sequential models meet parallel hardware.** LLM decoding generates one token at a time and is memory-bound, while GPUs and accelerators are built for massively parallel compute. As a result, LLM decoding can use less than 1% of a GPU's compute.
+I address these gaps through two complementary directions:
 
-I close these gaps along two orthogonal and complementary lines:
+- **Compression-aware architecture**: exploit sparsity, quantization, and lookup-based computing to reduce computation and data movement, enabling efficient execution on compressed representations.
+- **Architecture–system co-design**: expand useful parallelism through serving systems, compilers, and kernels, while designing accelerators around the compute and memory demands of LLM inference.
 
-- **Compression-aware architecture** (for the scaling gap): compress models and data so that the same hardware stores, moves, and computes on far less, through sparsity and quantization, and decompress them or compute on them natively next to the compute units. Its long-term form is a compression co-processor beside the main compute engine.
-- **Co-design for memory-bound LLM decoding** (for the structural gap): adapt each side of the stack to the other.
-  - *Top-down*: software expands parallelism to fit the hardware, through serving systems, compilers, kernels, and parallel decoding.
-  - *Bottom-up*: hardware fits both compute and memory demands, so that memory and compute complement each other, toward unified prefill–decode architectures for agentic serving.
+Together, these directions reduce the work AI requires and improve how effectively hardware performs it.
 
 <div style="margin:0.8em 0 1em;">
 {% include research_overview.svg %}
 </div>
+<p style="font-size:0.78em;line-height:1.5;color:#475569;margin:-0.4em 0 1em;"><b>Scaling gap:</b> every two years, LLM parameters grow by about <span style="color:#E5484D;font-weight:700;">10×</span> (340M in BERT to 1T in Kimi K2), while flagship GPU compute grows by about <span style="color:#E5484D;font-weight:700;">2.3×</span> and memory by about <span style="color:#E5484D;font-weight:700;">2×</span> (NVIDIA V100 to B300, per-GPU peak and HBM capacity). Unlike the classic memory wall, where processors outpace memory, models now outpace both. <b>Utilization gap:</b> each decoding step streams the full model and a growing KV cache through memory, so at small batch sizes LLM decoding can use <span style="color:#E5484D;font-weight:700;">less than 1%</span> of peak GPU compute (<a href="https://arxiv.org/abs/2306.06000">Jin et al., NeurIPS 2023</a>).</p>
 
-<details style="margin:1.2em 0 0.8em;">
+<details style="margin:0.8em 0 0.8em;">
+<summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Looking Ahead</summary>
+<ul>
+<li><b>Compression co-processor:</b> a lightweight engine of decoders and encoders beside the main compute units, so that sparse and quantized data flow at full speed.</li>
+<li><b>Unified prefill–decode architectures for agentic serving:</b> hardware that matches the shifting compute and memory demands of multi-step agent workloads.</li>
+</ul>
+</details>
+
+
+<details style="margin:0.8em 0 0.8em;">
 <summary style="cursor:pointer;font-weight:700;color:#012169;font-size:1.05em;margin:0.4em 0;">Sparsity Timeline</summary>
 {% include research_sparsity.svg %}
 </details>

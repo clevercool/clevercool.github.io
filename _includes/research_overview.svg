@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 0 696 241" style="width:100%;height:auto;display:block;font-family:inherit" role="img" aria-label="Research overview: compression-aware architecture (horizontal) and top-down/bottom-up co-design for LLM decoding (vertical), meeting at the accelerator">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 0 696 241" style="width:100%;height:auto;display:block;font-family:inherit" role="img" aria-label="Research overview: compression-aware architecture (horizontal), computing on compressed data, and software/hardware co-design for LLM decoding (vertical), meeting at the accelerator">
 <defs>
 <marker id="m1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#E89923"/></marker>
 <marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#012169"/></marker>
 <marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#012169"/></marker>
 <marker id="mw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF"/></marker>
 </defs>
-<text x="400.0" y="20" text-anchor="middle" font-size="13.05" font-weight="700" fill="#012169">Hardware–Software Co-Design for Efficient AI Systems</text>
+<text x="400.0" y="20" text-anchor="middle" font-size="13.05" font-weight="700" fill="#1F5FBF">Hardware–Software Co-Design for Efficient AI Systems</text>
 <g transform="translate(0,10)">
 <!-- 1 -->
-<text x="149" y="84.5" text-anchor="middle" font-size="11" font-weight="700" fill="#C77C12">Compression</text>
-<text x="149" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#C77C12">Co-processor</text>
+<text x="149" y="84.5" text-anchor="middle" font-size="11" font-weight="700" fill="#C77C12">Compression-Aware</text>
+<text x="149" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#C77C12">Architecture</text>
 <text x="651" y="84.5" text-anchor="middle" font-size="11" font-weight="700" fill="#C77C12">Sparsity<tspan x="651" dy="13.5">Quantization</tspan></text>
 <rect x="100" y="102.5" width="98" height="39" rx="7" fill="#FDF5EA" stroke="#C77C12" stroke-width="1.2"/>
 <g transform="translate(-26,-1)"><text x="175.0" y="115.5" text-anchor="middle" font-size="10.80" font-weight="700" fill="#C77C12">Decoder</text><rect x="154.0" y="121.0" width="7" height="7" rx="1.3" fill="#E89923" stroke="#E89923" stroke-width="0.6"/><rect x="154.0" y="130.0" width="7" height="7" rx="1.3" fill="#E89923" stroke="#E89923" stroke-width="0.6"/><path d="M164.0,129.0 L173.0,129.0" stroke="#E89923" stroke-width="1.2" marker-end="url(#m1)"/><rect x="177.0" y="121.0" width="7" height="7" rx="1.3" fill="#FBE6C7" stroke="#E89923" stroke-width="0.6"/><rect x="186.0" y="121.0" width="7" height="7" rx="1.3" fill="#FBE6C7" stroke="#E89923" stroke-width="0.6"/><rect x="177.0" y="130.0" width="7" height="7" rx="1.3" fill="#FBE6C7" stroke="#E89923" stroke-width="0.6"/><rect x="186.0" y="130.0" width="7" height="7" rx="1.3" fill="#FBE6C7" stroke="#E89923" stroke-width="0.6"/></g>
@@ -22,18 +22,19 @@
 <g fill="#94A3B8"><rect x="388.6" y="98.0" width="2.8" height="4" rx="0.7"/><rect x="388.6" y="142.0" width="2.8" height="4" rx="0.7"/><rect x="376.0" y="110.6" width="4" height="2.8" rx="0.7"/><rect x="420.0" y="110.6" width="4" height="2.8" rx="0.7"/><rect x="398.6" y="98.0" width="2.8" height="4" rx="0.7"/><rect x="398.6" y="142.0" width="2.8" height="4" rx="0.7"/><rect x="376.0" y="120.6" width="4" height="2.8" rx="0.7"/><rect x="420.0" y="120.6" width="4" height="2.8" rx="0.7"/><rect x="408.6" y="98.0" width="2.8" height="4" rx="0.7"/><rect x="408.6" y="142.0" width="2.8" height="4" rx="0.7"/><rect x="376.0" y="130.6" width="4" height="2.8" rx="0.7"/><rect x="420.0" y="130.6" width="4" height="2.8" rx="0.7"/></g>
 <rect x="380.0" y="102.0" width="40" height="40" rx="4.5" fill="#012169"/>
 <rect x="386.00" y="108.00" width="5.50" height="5.50" rx="1" fill="#E89923"/><rect x="393.50" y="108.00" width="5.50" height="5.50" rx="1" fill="#E89923"/><rect x="401.00" y="108.00" width="5.50" height="5.50" rx="1" fill="#E89923"/><rect x="408.50" y="108.00" width="5.50" height="5.50" rx="1" fill="#E89923"/><rect x="386.00" y="115.50" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="393.50" y="115.50" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="401.00" y="115.50" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="408.50" y="115.50" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="386.00" y="123.00" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="393.50" y="123.00" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="401.00" y="123.00" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="408.50" y="123.00" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="386.00" y="130.50" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="393.50" y="130.50" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="401.00" y="130.50" width="5.50" height="5.50" rx="1" fill="#2E4A85"/><rect x="408.50" y="130.50" width="5.50" height="5.50" rx="1" fill="#2E4A85"/>
-<text x="361" y="116" text-anchor="end" font-size="9.45" font-weight="600" fill="#1E293B"><tspan font-weight="700" fill="#C77C12">Scaling Gap:</tspan> LLM parameters <tspan font-weight="700" fill="#E5484D">10×</tspan>,</text>
-<text x="432" y="116" font-size="9.45" font-weight="600" fill="#1E293B">compute <tspan font-weight="700" fill="#E5484D">2.3×</tspan>, memory <tspan font-weight="700" fill="#E5484D">2×</tspan> per 2 years</text>
+<text x="361" y="116" text-anchor="end" font-size="9.45" font-weight="600" fill="#1E293B"><tspan font-weight="700" fill="#C77C12">Scaling Gap:</tspan> model demands</text>
+<text x="432" y="116" font-size="9.45" font-weight="600" fill="#1E293B">outpace hardware capacity</text>
 <!-- 2 -->
-<rect x="295.0" y="22" width="210" height="40" rx="9" fill="#EEF4FB" stroke="#012169" stroke-width="1.2"/>
-<text x="400" y="40" text-anchor="middle" font-size="10.80" font-weight="700" fill="#012169">Top-Down: Adapting the Software</text>
-<text x="400" y="55" text-anchor="middle" font-size="9.00" fill="#334155">Expand parallelism to fit the hardware</text>
+<rect x="285.0" y="22" width="230" height="40" rx="9" fill="#EEF4FB" stroke="#012169" stroke-width="1.2"/>
+<text x="400" y="40" text-anchor="middle" font-size="10.80" font-weight="700" fill="#1F5FBF">Software: Expand Useful Parallelism</text>
+<text x="400" y="55" text-anchor="middle" font-size="9.00" fill="#334155">Top-down: adapt software to the hardware</text>
 <line x1="400.0" y1="63" x2="400.0" y2="94" stroke="#012169" stroke-width="1.6" marker-end="url(#m2)"/>
 <!-- 3 -->
 <line x1="400.0" y1="186" x2="400.0" y2="149.0" stroke="#012169" stroke-width="1.6" marker-end="url(#m3)"/>
-<rect x="295.0" y="187" width="210" height="40" rx="9" fill="#EEF4FB" stroke="#012169" stroke-width="1.2"/>
-<text x="400" y="205" text-anchor="middle" font-size="10.80" font-weight="700" fill="#012169">Bottom-Up: Adapting the Hardware</text>
-<text x="400" y="220" text-anchor="middle" font-size="9.00" fill="#334155">Fit both compute and memory demands</text>
-<text x="400" y="182.5" text-anchor="middle" font-size="9.45" font-weight="600" fill="#1E293B" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#012169">Structural Gap:</tspan> LLM decoding uses <tspan font-weight="700" fill="#E5484D">&lt;1%</tspan> of GPU compute</text>
+<rect x="285.0" y="187" width="230" height="40" rx="9" fill="#EEF4FB" stroke="#012169" stroke-width="1.2"/>
+<text x="400" y="205" text-anchor="middle" font-size="10.80" font-weight="700" fill="#1F5FBF">Hardware: Balance Compute and Memory</text>
+<text x="400" y="220" text-anchor="middle" font-size="9.00" fill="#334155">Bottom-up: adapt hardware to LLM inference</text>
+<text x="400" y="182.5" text-anchor="middle" font-size="9.45" font-weight="600" fill="#1E293B" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#1F5FBF">Utilization Gap:</tspan> limited compute utilization during decoding</text>
+<text x="400" y="163" text-anchor="middle" font-size="9.45" font-style="italic" font-weight="700" fill="#C77C12" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Compute on Compressed Data</text>
 </g>
 </svg>

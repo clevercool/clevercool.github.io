@@ -57,7 +57,7 @@ An up-to-date publication and citation record is available on my [Google Scholar
 
 My research focuses on computer architecture and hardware–software co-design for efficient, scalable AI systems. It starts from two gaps between AI models and the hardware that runs them:
 
-- **Gap 1, the scaling gap: models outgrow hardware.** Every two years, LLM parameters grow by about 410×, while compute grows by about 3× and memory by about 2×. Unlike the classic memory wall, where processors outpace memory, models now outpace both compute and memory, so hardware scaling alone cannot keep up.
+- **Gap 1, the scaling gap: models outgrow hardware.** Every two years, LLM parameters grow by about 10× (from 340M in BERT to 1T in Kimi K2), while flagship GPU compute grows by about 2.3× and memory by about 2× (V100 to B300). Unlike the classic memory wall, where processors outpace memory, models now outpace both compute and memory, so hardware scaling alone cannot keep up.
 - **Gap 2, the structural gap: sequential models meet parallel hardware.** LLM decoding generates one token at a time and is memory-bound, while GPUs and accelerators are built for massively parallel compute. As a result, LLM decoding can use less than 1% of a GPU's compute.
 
 I close these gaps along two orthogonal and complementary lines:

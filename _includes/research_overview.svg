@@ -9,7 +9,7 @@
 <g transform="translate(0,10)">
 <!-- 1 -->
 <text x="149" y="84.5" text-anchor="middle" font-size="11" font-weight="700" fill="#C77C12">Compression</text>
-<text x="149" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#C77C12">Architecture</text>
+<text x="149" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#C77C12">Co-processor</text>
 <text x="651" y="84.5" text-anchor="middle" font-size="11" font-weight="700" fill="#C77C12">Sparsity<tspan x="651" dy="13.5">Quantization</tspan></text>
 <rect x="100" y="102.5" width="98" height="39" rx="7" fill="#FDF5EA" stroke="#C77C12" stroke-width="1.2"/>
 <g transform="translate(-26,-1)"><text x="175.0" y="115.5" text-anchor="middle" font-size="10.80" font-weight="700" fill="#C77C12">Decoder</text><rect x="154.0" y="121.0" width="7" height="7" rx="1.3" fill="#E89923" stroke="#E89923" stroke-width="0.6"/><rect x="154.0" y="130.0" width="7" height="7" rx="1.3" fill="#E89923" stroke="#E89923" stroke-width="0.6"/><path d="M164.0,129.0 L173.0,129.0" stroke="#E89923" stroke-width="1.2" marker-end="url(#m1)"/><rect x="177.0" y="121.0" width="7" height="7" rx="1.3" fill="#FBE6C7" stroke="#E89923" stroke-width="0.6"/><rect x="186.0" y="121.0" width="7" height="7" rx="1.3" fill="#FBE6C7" stroke="#E89923" stroke-width="0.6"/><rect x="177.0" y="130.0" width="7" height="7" rx="1.3" fill="#FBE6C7" stroke="#E89923" stroke-width="0.6"/><rect x="186.0" y="130.0" width="7" height="7" rx="1.3" fill="#FBE6C7" stroke="#E89923" stroke-width="0.6"/></g>

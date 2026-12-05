@@ -172,7 +172,7 @@ ICCD 2022.
 **[9]** ``DAC 2026`` Yuzhe Fu, Hancheng Ye, **Cong Guo**\*, Junyao Zhang, Qinsi Wang, Yueqian Lin, Changchun Zhou, Hai Li, Yiran Chen; [FlashFPS: Efficient Farthest Point Sampling for Large-Scale Point Clouds via Pruning and Caching](https://arxiv.org/abs/2604.17720). In ACM/IEEE Design Automation Conference (DAC), 2026.
 [![](https://img.shields.io/github/stars/Yuzhe-Fu/FlashFPS?style=social&label=Code+Stars)](https://github.com/Yuzhe-Fu/FlashFPS)
 
-**[10]** ``DAC 2026`` Jiale Xu=, Yi Xiong=, Rui Zhang=, **Cong Guo**\*, Zihan Liu, Yangjie Zhou, Weiming Hu, Hao Wu, Boyu Li, Junping Zhao\*, Minyi Guo, Jingwen Leng\*, Zongwei Zhu, Xuehai Zhou; [eLLM: Elastic Memory Management Framework for Efficient LLM Serving](https://arxiv.org/abs/2506.15155). In ACM/IEEE Design Automation Conference (DAC), 2026.
+**[10]** ``DAC 2026`` Jiale Xu=, Yi Xiong=, Rui Zhang=, **Cong Guo**\*, Zihan Liu, Yangjie Zhou, Weiming Hu, Hao Wu, Boyu Li, Junping Zhao\*, Minyi Guo, Zongwei Zhu\*, Xuehai Zhou, Jingwen Leng; [eLLM: Elastic Memory Management Framework for Efficient LLM Serving](https://arxiv.org/abs/2506.15155). In ACM/IEEE Design Automation Conference (DAC), 2026.
 
 **[11]** ``ISCA 2025`` **Cong Guo**\*, Chiyue Wei, Jiaming Tang, Bowen Duan, Song Han, Hai Li, Yiran Chen; [Transitive Array: An Efficient GEMM Accelerator with Result Reuse](https://arxiv.org/abs/2504.16339). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2025.
 

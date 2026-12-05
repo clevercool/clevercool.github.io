@@ -172,7 +172,7 @@ ICCD 2022.
 **[9]** ``DAC 2026`` Yuzhe Fu, Hancheng Ye, **Cong Guo**\*, Junyao Zhang, Qinsi Wang, Yueqian Lin, Changchun Zhou, Hai Li, Yiran Chen; [FlashFPS: Efficient Farthest Point Sampling for Large-Scale Point Clouds via Pruning and Caching](https://arxiv.org/abs/2604.17720). In ACM/IEEE Design Automation Conference (DAC), 2026.
 [![](https://img.shields.io/github/stars/Yuzhe-Fu/FlashFPS?style=social&label=Code+Stars)](https://github.com/Yuzhe-Fu/FlashFPS)
 
-**[10]** ``DAC 2026`` Jiale Xu=, Rui Zhang=, Yi Xiong=, **Cong Guo**\*, Zihan Liu, Yangjie Zhou, Weiming Hu, Hao Wu, Changxu Shao, Ziqing Wang, Yongjie Yuan, Junping Zhao\*, Minyi Guo, Jingwen Leng\*; [eLLM: Elastic Memory Management Framework for Efficient LLM Serving](https://arxiv.org/abs/2506.15155). In ACM/IEEE Design Automation Conference (DAC), 2026.
+**[10]** ``DAC 2026`` Jiale Xu=, Yi Xiong=, Rui Zhang=, **Cong Guo**\*, Zihan Liu, Yangjie Zhou, Weiming Hu, Hao Wu, Boyu Li, Junping Zhao\*, Minyi Guo, Jingwen Leng\*, Zongwei Zhu, Xuehai Zhou; [eLLM: Elastic Memory Management Framework for Efficient LLM Serving](https://arxiv.org/abs/2506.15155). In ACM/IEEE Design Automation Conference (DAC), 2026.
 
 **[11]** ``ISCA 2025`` **Cong Guo**\*, Chiyue Wei, Jiaming Tang, Bowen Duan, Song Han, Hai Li, Yiran Chen; [Transitive Array: An Efficient GEMM Accelerator with Result Reuse](https://arxiv.org/abs/2504.16339). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2025.
 
@@ -180,7 +180,7 @@ ICCD 2022.
 
 **[13]** ``ISCA 2025`` Feng Cheng, **Cong Guo**\*, Chiyue Wei, Junyao Zhang, Changchun Zhou, Edward Hanson, Jiaqi Zhang, Xiaoxiao Liu, Hai Li, Yiran Chen; [Ecco: Improving Memory Bandwidth and Capacity for LLMs via Entropy-aware Cache Compression](https://arxiv.org/abs/2505.06901). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2025.
 
-**[14]** ``HPCA 2025`` Chiyue Wei, **Cong Guo**\*, Feng Cheng, Shiyu Li, Hao Yang, Hai Li, Yiran Chen; [Prosperity: Accelerating Spiking Neural Networks via Product Sparsity](https://arxiv.org/abs/2503.03379). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025.
+**[14]** ``HPCA 2025`` Chiyue Wei, **Cong Guo**\*, Feng Cheng, Shiyu Li, Hao Frank Yang, Hai Li, Yiran Chen; [Prosperity: Accelerating Spiking Neural Networks via Product Sparsity](https://arxiv.org/abs/2503.03379). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025.
 [![](https://img.shields.io/github/stars/dubcyfor3/Prosperity?style=social&label=Code+Stars)](https://github.com/dubcyfor3/Prosperity)
 
 **[15]** ``IEEE CAS-M 2025`` **Cong Guo**, Feng Cheng, Zhixu Du, James Kiessling, Jonathan Ku, Shiyu Li, Ziru Li, Mingyuan Ma, Tergel Molom-Ochir, Benjamin Morris, Haoxuan Shan, Jingwei Sun, Yitu Wang, Chiyue Wei, Xueying Wu, Yuhao Wu, Hao Frank Yang, Jingyang Zhang, Junyao Zhang, Qilin Zheng, Guanglei Zhou, Hai Li, Yiran Chen; [A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models](https://ieeexplore.ieee.org/abstract/document/10876858). In IEEE Circuits and Systems Magazine (CAS-M), 2025. 
@@ -218,11 +218,11 @@ ICCD 2022.
 
 **[30]** ``IEEE TCAS-I 2026`` Tergel Molom-Ochir, Benjamin F. Morris, Mark Horton, Chiyue Wei, **Cong Guo**, Brady Taylor, Peter Liu, Shan X. Wang, Deliang Fan, Hai Li, Yiran Chen; CAMformer: Binary Associative Memory Is All You Need. In IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I), 2026.
 
-**[31]** ``SC 2025`` Yangjie Zhou, Honglin Zhu, Qian Qiu, Weihao Cui, Zihan Liu, Peng Chen, Mohamed Wahib, **Cong Guo**, Siyuan Feng, Jintao Meng, Haidong Lan, Jingwen Leng, Yun Lin, Jin Song Dong, Wenxi Zhu, Minwen Deng; [A Sample-Free Compilation Framework for Efficient Dynamic Tensor Computation](https://dl.acm.org/doi/10.1145/3712285.3759779). In International Conference for High Performance Computing, Networking, Storage and Analysis (SC), 2025.
+**[31]** ``IEEE TCAD 2026`` Yangjie Zhou, Zhihui Zhang, Shuwen Lu, **Cong Guo**, Jingwen Leng, Feng Zhang, Yufei Ma, Yun Liang, Minyi Guo; [A Full-Stack Framework for GNN Acceleration via Partition-Compiler-Architecture Co-Design](https://ieeexplore.ieee.org/document/11165431). In IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2026.
 
-**[32]** ``IEEE TCAD 2025`` Yangjie Zhou, Zhihui Zhang, Shuwen Lu, **Cong Guo**, Jingwen Leng, Feng Zhang, Yufei Ma, Yun Liang, Minyi Guo; [A Full-Stack Framework for GNN Acceleration via Partition-Compiler-Architecture Co-Design](https://ieeexplore.ieee.org/document/11165431). In IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2025.
+**[32]** ``SC 2025`` Yangjie Zhou, Honglin Zhu, Qian Qiu, Weihao Cui, Zihan Liu, Peng Chen, Mohamed Wahib, **Cong Guo**, Siyuan Feng, Jintao Meng, Haidong Lan, Jingwen Leng, Yun Lin, Jin Song Dong, Wenxi Zhu, Minwen Deng; [A Sample-Free Compilation Framework for Efficient Dynamic Tensor Computation](https://dl.acm.org/doi/10.1145/3712285.3759779). In International Conference for High Performance Computing, Networking, Storage and Analysis (SC), 2025.
 
-**[33]** ``HPCA 2025`` Zihan Liu, Xinhao Luo, Junxian Guo, Wentao Ni, Yangjie Zhou, Yue Guan, **Cong Guo**, Weihao Cui, Yu Feng, Minyi Guo, Yuhao Zhu, Minjia Zhang, Jingwen Leng, Chen Jin; [VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference](https://arxiv.org/abs/2503.02236). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025. 
+**[33]** ``HPCA 2025`` Zihan Liu, Xinhao Luo, Junxian Guo, Wentao Ni, Yangjie Zhou, Yue Guan, **Cong Guo**, Weihao Cui, Yu Feng, Minyi Guo, Yuhao Zhu, Minjia Zhang, Chen Jin, Jingwen Leng; [VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference](https://arxiv.org/abs/2503.02236). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025. 
 
 **[34]** ``HPCA 2025`` Weiming Hu, Haoyan Zhang, **Cong Guo**, Yu Feng, Renyang Guan, Zhendong Hua, Zihan Liu, Yue Guan, Minyi Guo, Jingwen Leng; [MANT: Efficient Low-bit Group Quantization for LLMs via Mathematically Adaptive Numerical Type](https://arxiv.org/abs/2502.18755). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025.
 
@@ -234,9 +234,9 @@ ICCD 2022.
 
 **[38]** ``AISE 2025`` Haoxuan Shan, Chiyue Wei, Xiaoxuan Yang, **Cong Guo**, Hai Li, Yiran Chen; Neuromorphic Computing in the Era of Large Models. In Artificial Intelligence Science and Engineering, 2025.
 
-**[39]** ``ASPLOS 2024`` Zihan Liu, Wentao Ni, Jingwen Leng, Yu Feng, **Cong Guo**, Quan Chen, Chao Li, Minyi Guo, Yuhao Zhu; [JUNO: Optimizing High-Dimensional Approximate Nearest Neighbour Search with Sparsity-Aware Algorithm and Ray-Tracing Core Mapping](https://arxiv.org/abs/2312.01712). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2024. 
+**[39]** ``IEEE TC 2025`` Chen Zhang, Yang Wang, Zhiqiang Xie, **Cong Guo**, Yunxin Liu, Jingwen Leng, Zhigang Ji, Yuan Xie, Ru Huang; [DSTC: Dual-Side Sparse Tensor Core for DNNs Acceleration on Modern GPU Architectures](https://ieeexplore.ieee.org/abstract/document/10709841). In IEEE Transactions on Computers (TC), 2024.
 
-**[40]** ``IEEE TC 2024`` Chen Zhang, Yang Wang, Zhiqiang Xie, **Cong Guo**, Yunxin Liu, Jingwen Leng, Guangyu Sun, Zhigang Ji, Runsheng Wang, Yuan Xie, Ru Huang; [DSTC: Dual-Side Sparsity Tensor Core for DNNs Acceleration on Modern GPU Architectures](https://ieeexplore.ieee.org/abstract/document/10709841). In IEEE Transactions on Computers (TC), 2024.
+**[40]** ``ASPLOS 2024`` Zihan Liu, Wentao Ni, Jingwen Leng, Yu Feng, **Cong Guo**, Quan Chen, Chao Li, Minyi Guo, Yuhao Zhu; [JUNO: Optimizing High-Dimensional Approximate Nearest Neighbour Search with Sparsity-Aware Algorithm and Ray-Tracing Core Mapping](https://arxiv.org/abs/2312.01712). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2024. 
 
 **[41]** ``CF 2023`` Yangjie Zhou, Yaoxu Song, Jingwen Leng, Zihan Liu, Weihao Cui, Zhendong Zhang, **Cong Guo**, Quan Chen, Li Li, Minyi Guo; [AdaptGear: Accelerating GNN Training via Adaptive Subgraph-Level Kernels on GPUs](https://arxiv.org/abs/2305.17408). In ACM International Conference on Computing Frontiers (CF), 2023. 
 

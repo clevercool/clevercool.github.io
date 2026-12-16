@@ -32,6 +32,26 @@ redirect_from:
     font-weight: bold;
     word-break: break-word;
 }
+.job-market-box{
+    background: #EEF4FB;
+    border: 1px solid #1F5FBF;
+    border-left: 5px solid #012169;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 1.2em 0 1.4em 0;
+    line-height: 1.7;
+}
+.job-market-tag{
+    display: inline-block;
+    background: #012169;
+    color: #fff;
+    font-size: 0.8em;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 1px 9px;
+    border-radius: 4px;
+    margin-right: 0.5em;
+}
 </style>
 
 <span class='anchor' id='about-me'></span>
@@ -48,10 +68,15 @@ redirect_from:
 📮 <b>Contact:</b> <a href="mailto:congguo.ai@gmail.com">congguo.ai@gmail.com</a> — please use this address for all correspondence. My previous institutional email is no longer in use.
 </div> -->
 
-I am a Visiting Research Scientist in the [AI and Systems Co-Design](https://aisystemcodesign.github.io/) group at **Meta** (Menlo Park, CA). Previously, I was a Postdoctoral Associate in the Department of Electrical and Computer Engineering at Duke University, working with [Prof. Yiran Chen](https://ece.duke.edu/people/yiran-chen/) and [Prof. Hai (Helen) Li](https://ece.duke.edu/people/hai-helen-li/). I received my Ph.D. in Computer Science from Shanghai Jiao Tong University in 2023, supervised by [Prof. Jingwen Leng](https://www.cs.sjtu.edu.cn/~leng-jw/). **I am on the 2026–2027 academic job market, seeking tenure-track faculty positions in computer architecture, AI systems, and hardware–software co-design.**
+I am a Visiting Research Scientist in the [AI and Systems Co-Design](https://aisystemcodesign.github.io/) group at **Meta** (Menlo Park, CA). Previously, I was a Postdoctoral Associate in the Department of Electrical and Computer Engineering at Duke University, working with [Prof. Yiran Chen](https://ece.duke.edu/people/yiran-chen/) and [Prof. Hai (Helen) Li](https://ece.duke.edu/people/hai-helen-li/). I received my Ph.D. in Computer Science from Shanghai Jiao Tong University in 2023, supervised by [Prof. Jingwen Leng](https://www.cs.sjtu.edu.cn/~leng-jw/).
 
 I have authored 45 peer-reviewed publications, 23 as first or corresponding author, including 20 papers at HPCA, ISCA, ASPLOS, and MICRO (13 as first or corresponding author). My work has received Best Paper nominations at HPCA 2026 and ASPLOS 2026, and an IEEE Micro Top Picks Honorable Mention for 2022.
 An up-to-date publication and citation record is available on my [Google Scholar](https://scholar.google.com/citations?user=r3IEwrgAAAAJ) <a href='https://scholar.google.com/citations?user=r3IEwrgAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
+
+<div class="job-market-box">
+<span class="job-market-tag">🎓 On the Job Market</span>
+I am on the <b>2026–2027 academic job market</b>, seeking tenure-track faculty positions in <b>computer architecture, AI systems, and hardware–software co-design</b>.
+</div>
 
 # 🔬 My Research
 

@@ -73,10 +73,12 @@ I am a Visiting Research Scientist in the [AI and Systems Co-Design](https://ais
 I have authored 46 peer-reviewed publications, 24 as first or corresponding author, including 21 papers at HPCA, ISCA, ASPLOS, and MICRO (14 as first or corresponding author). My work has received Best Paper nominations at HPCA 2026 and ASPLOS 2026, and an IEEE Micro Top Picks Honorable Mention for 2022.
 An up-to-date publication and citation record is available on my [Google Scholar](https://scholar.google.com/citations?user=r3IEwrgAAAAJ) <a href='https://scholar.google.com/citations?user=r3IEwrgAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
 
+{% comment %} Job-market callout, hidden 2026-12-29; remove the comment tags to show it again.
 <div class="job-market-box">
 <span class="job-market-tag">🎓 On the Job Market</span>
 I am on the <b>2026–2027 academic job market</b>, seeking tenure-track faculty positions in <b>computer architecture, AI systems, and hardware–software co-design</b>.
 </div>
+{% endcomment %}
 
 # 🔬 My Research
 

@@ -270,7 +270,7 @@ ICCD 2022.
 
 **[42]** ``CF 2023`` Yangjie Zhou, Yaoxu Song, Jingwen Leng, Zihan Liu, Weihao Cui, Zhendong Zhang, **Cong Guo**, Quan Chen, Li Li, Minyi Guo; [AdaptGear: Accelerating GNN Training via Adaptive Subgraph-Level Kernels on GPUs](https://arxiv.org/abs/2305.17408). In ACM International Conference on Computing Frontiers (CF), 2023. 
 
-**[43]** ``MSN 2022`` Mustafa Tarik Sanic, **Cong Guo**, Jingwen Leng, Minyi Guo, Weiyin Ma; [Towards Reliable AI Applications via Algorithm-Based Fault Tolerance on NVDLA](https://www.computer.org/csdl/proceedings-article/msn/2022/645700a736/1LUtObKmgko). In International Conference on Mobility, Sensing and Networking (MSN), 2022.
+**[43]** ``MSN 2022`` Mustafa Tarik Sanic, **Cong Guo**, Jingwen Leng, Minyi Guo, Weiyin Ma; [Towards Reliable AI Applications via Algorithm-Based Fault Tolerance on NVDLA](https://www.computer.org/csdl/proceedings-article/msn/2022/645700a736/1LUtObKmgko). In International Conference on Mobility, Sensing and Networking (MSN), 2022. <span style="color:red">(Best Paper Award)</span>
 
 **[44]** ``IISWC 2021`` Yangjie Zhou, Mengtian Yang, **Cong Guo**, Jingwen Leng, Yun Liang, Quan Chen, Minyi Guo, Yuhao Zhu; [Characterizing and Demystifying the Implicit Convolution Algorithm on Commercial Matrix-Multiplication Accelerators](https://arxiv.org/abs/2110.03901). In IEEE International Symposium on Workload Characterization (IISWC), 2021.
 
@@ -293,6 +293,7 @@ ICCD 2022.
 - *2024.03* [**Outstanding Doctoral Dissertation Award**](https://www.gs.sjtu.edu.cn/yxbslw?year_id=187#anchor) (Top 1%), Shanghai Jiao Tong University
 - *2024.03* Outstanding Doctoral Graduate, Shanghai Jiao Tong University
 - *2023.07* [**IEEE Micro Top Picks from 2022 Computer Architecture Conferences Honorable Mention**](https://www.computer.org/csdl/magazine/mi/2023/04/10167515/1OjMSZbXMas)
+- *2022.12* **MSN 2022 Best Paper Award**, International Conference on Mobility, Sensing and Networking
 - *2022.08* Excellent Ph.D. Scholarship of Yang Yuanqing Education Fund (Top 3 of 500+), Shanghai Jiao Tong University
 - *2020.11* Ph.D. National Scholarship (Top 8 of 500+), Ministry of Education (China)
 - *2020.07* DAC 2020 Richard Newton Young Student Fellow, Design Automation Conference

@@ -52,6 +52,42 @@ redirect_from:
     border-radius: 4px;
     margin-right: 0.5em;
 }
+/* Publication list: number | venue tag | text, all aligned */
+.pub{
+    position: relative;
+    padding-left: 12.6em;
+}
+.pub-no{
+    position: absolute;
+    left: 0;
+    width: 2.3em;
+    text-align: right;
+    font-weight: 700;
+}
+.pub-tag{
+    position: absolute;
+    left: 2.8em;
+    top: 0.25em;
+    width: 9.2em;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #EEF4FB;
+    border-left: 4px solid #012169;
+    padding: 0 0.55em 0 0.5em;
+    line-height: 1.6;
+    white-space: nowrap;
+}
+.pub-tag b, .pub-tag span{
+    font-size: 0.8em;
+}
+.pub-tag b{ color: #012169; }
+.pub-tag span{ color: #1F5FBF; font-variant-numeric: tabular-nums; }
+@media (max-width: 767px){
+    .pub{ padding-left: 0; padding-top: 2em; }
+    .pub-no{ top: 0; width: auto; }
+}
 </style>
 
 <span class='anchor' id='about-me'></span>
@@ -174,109 +210,155 @@ ICCD 2022.
 <small>*: Corresponding Author; =: Equal Contribution</small>
 
 
-**[1]** ``HPCA 2027`` **Cong Guo**=\*, Xuanzeng Song=, Bowen Duan, Haoxuan Shan, Chiyue Wei, Yuzhe Fu, Adnan Aziz, Hai Li, Yiran Chen; Duet: Harmonizing Compute and Memory Demands for LLM Decoding. In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027.
+<span class="pub-no">[1]</span> <span class="pub-tag"><b>HPCA</b> <span>2027</span></span> **Cong Guo**=\*, Xuanzeng Song=, Bowen Duan, Haoxuan Shan, Chiyue Wei, Yuzhe Fu, Adnan Aziz, Hai Li, Yiran Chen; Duet: Harmonizing Compute and Memory Demands for LLM Decoding. In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027.
+{: .pub}
 
-**[2]** ``ASPLOS 2027`` Haoxuan Shan=, **Cong Guo**=\*, Bowen Duan, Chiyue Wei, Feng Cheng, Yuzhe Fu, Yintao He, Hai Li, Yiran Chen; [Vortex: Bridging Extreme Compression and Efficient LLM Inference](https://arxiv.org/abs/2609.12208). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027.
+<span class="pub-no">[2]</span> <span class="pub-tag"><b>ASPLOS</b> <span>2027</span></span> Haoxuan Shan=, **Cong Guo**=\*, Bowen Duan, Chiyue Wei, Feng Cheng, Yuzhe Fu, Yintao He, Hai Li, Yiran Chen; [Vortex: Bridging Extreme Compression and Efficient LLM Inference](https://arxiv.org/abs/2609.12208). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027.
 [![](https://img.shields.io/github/stars/shanhx2000/Vortex?style=social&label=Code+Stars)](https://github.com/shanhx2000/Vortex)
+{: .pub}
 
-**[3]** ``ASPLOS 2027`` Chiyue Wei=, **Cong Guo**=\*, Bowen Duan, Junyao Zhang, Haoxuan Shan, Yifei Wang, Yangjie Zhou, Yitu Wang, Aravind Sukumaran Rajam, Joel Coburn, Chunqiang Tang, Hai Li, Danyang Zhuo, Yiran Chen; [Proteus: Saturation-Aware Elastic Decoding for Diffusion LLM Serving](https://arxiv.org/abs/2605.24832). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027.
+<span class="pub-no">[3]</span> <span class="pub-tag"><b>ASPLOS</b> <span>2027</span></span> Chiyue Wei=, **Cong Guo**=\*, Bowen Duan, Junyao Zhang, Haoxuan Shan, Yifei Wang, Yangjie Zhou, Yitu Wang, Aravind Sukumaran Rajam, Joel Coburn, Chunqiang Tang, Hai Li, Danyang Zhuo, Yiran Chen; [Proteus: Saturation-Aware Elastic Decoding for Diffusion LLM Serving](https://arxiv.org/abs/2605.24832). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2027.
+{: .pub}
 
 
-**[4]** ``MICRO 2026`` Feng Cheng, **Cong Guo**\*, Junyao Zhang, Haoxuan Shan, Chiyue Wei, Hong Wang, Hai Li, Yiran Chen; Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs. In IEEE/ACM International Symposium on Microarchitecture (MICRO), 2026.
+<span class="pub-no">[4]</span> <span class="pub-tag"><b>MICRO</b> <span>2026</span></span> Feng Cheng, **Cong Guo**\*, Junyao Zhang, Haoxuan Shan, Chiyue Wei, Hong Wang, Hai Li, Yiran Chen; Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs. In IEEE/ACM International Symposium on Microarchitecture (MICRO), 2026.
+{: .pub}
 
 
-**[5]** ``ISCA 2026`` Bowen Duan=, **Cong Guo**=\*, Chiyue Wei, Haoxuan Shan, Yuzhe Fu, Xinhua Chen, Yifan Xu, Ziyue Zhang, Changchun Zhou, Hai Li, Yiran Chen; [EVA: Accelerating LLM Decoding via an Efficient Vector Quantization Architecture](https://arxiv.org/abs/2605.24144). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2026.
+<span class="pub-no">[5]</span> <span class="pub-tag"><b>ISCA</b> <span>2026</span></span> Bowen Duan=, **Cong Guo**=\*, Chiyue Wei, Haoxuan Shan, Yuzhe Fu, Xinhua Chen, Yifan Xu, Ziyue Zhang, Changchun Zhou, Hai Li, Yiran Chen; [EVA: Accelerating LLM Decoding via an Efficient Vector Quantization Architecture](https://arxiv.org/abs/2605.24144). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2026.
 [![](https://img.shields.io/github/stars/dbw6/Eva?style=social&label=Code+Stars)](https://github.com/dbw6/Eva)
+{: .pub}
 
-**[6]** ``ICLR 2026`` Xinhua Chen=, Sitao Huang=, **Cong Guo**=\*, Chiyue Wei, Yintao He, Jianyi Zhang, Hai Li, Yiran Chen; [DPad: Efficient Diffusion Language Models with Suffix Dropout](https://arxiv.org/abs/2508.14148). In International Conference on Learning Representations (ICLR), 2026.
+<span class="pub-no">[6]</span> <span class="pub-tag"><b>ICLR</b> <span>2026</span></span> Xinhua Chen=, Sitao Huang=, **Cong Guo**=\*, Chiyue Wei, Yintao He, Jianyi Zhang, Hai Li, Yiran Chen; [DPad: Efficient Diffusion Language Models with Suffix Dropout](https://arxiv.org/abs/2508.14148). In International Conference on Learning Representations (ICLR), 2026.
 [![](https://img.shields.io/github/stars/Crys-Chen/DPad?style=social&label=Code+Stars)](https://github.com/Crys-Chen/DPad)
+{: .pub}
 
-**[7]** ``HPCA 2026`` Chiyue Wei=, **Cong Guo**=\*, Junyao Zhang, Haoxuan Shan, Yifan Xu, Ziyue Zhang, Yudong Liu, Qinsi Wang, Changchun Zhou, Hai Li, Yiran Chen; [Focus: A Streaming Concentration Architecture for Efficient Vision-Language Models](https://arxiv.org/abs/2512.14661). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026.
+<span class="pub-no">[7]</span> <span class="pub-tag"><b>HPCA</b> <span>2026</span></span> Chiyue Wei=, **Cong Guo**=\*, Junyao Zhang, Haoxuan Shan, Yifan Xu, Ziyue Zhang, Yudong Liu, Qinsi Wang, Changchun Zhou, Hai Li, Yiran Chen; [Focus: A Streaming Concentration Architecture for Efficient Vision-Language Models](https://arxiv.org/abs/2512.14661). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026.
 [![](https://img.shields.io/github/stars/dubcyfor3/Focus?style=social&label=Code+Stars)](https://github.com/dubcyfor3/Focus) <span style="color:red">(Best Paper Nomination)</span> 
+{: .pub}
 
-**[8]** ``HPCA 2026`` Yuzhe Fu, Changchun Zhou\*, Hancheng Ye, Bowen Duan, Qiyu Huang, Chiyue Wei, **Cong Guo**\*, Hai Li, Yiran Chen; [FractalCloud: A Fractal-Inspired Architecture for Efficient Large-Scale Point Cloud Processing](https://arxiv.org/abs/2511.07665). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026.
+<span class="pub-no">[8]</span> <span class="pub-tag"><b>HPCA</b> <span>2026</span></span> Yuzhe Fu, Changchun Zhou\*, Hancheng Ye, Bowen Duan, Qiyu Huang, Chiyue Wei, **Cong Guo**\*, Hai Li, Yiran Chen; [FractalCloud: A Fractal-Inspired Architecture for Efficient Large-Scale Point Cloud Processing](https://arxiv.org/abs/2511.07665). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2026.
 [![](https://img.shields.io/github/stars/Yuzhe-Fu/FractalCloud?style=social&label=Code+Stars)](https://github.com/Yuzhe-Fu/FractalCloud)
+{: .pub}
 
-**[9]** ``ASP-DAC 2026`` Haoxuan Shan, **Cong Guo**\*, Chiyue Wei, Feng Cheng, Junyao Zhang, Hai Li, Yiran Chen; [Platinum: Path-Adaptable LUT-Based Accelerator Tailored for Low-Bit Weight Matrix Multiplication](https://arxiv.org/abs/2511.21910). In Asia and South Pacific Design Automation Conference (ASP-DAC), 2026.
+<span class="pub-no">[9]</span> <span class="pub-tag"><b>ASP-DAC</b> <span>2026</span></span> Haoxuan Shan, **Cong Guo**\*, Chiyue Wei, Feng Cheng, Junyao Zhang, Hai Li, Yiran Chen; [Platinum: Path-Adaptable LUT-Based Accelerator Tailored for Low-Bit Weight Matrix Multiplication](https://arxiv.org/abs/2511.21910). In Asia and South Pacific Design Automation Conference (ASP-DAC), 2026.
+{: .pub}
 
-**[10]** ``DAC 2026`` Yuzhe Fu, Hancheng Ye, **Cong Guo**\*, Junyao Zhang, Qinsi Wang, Yueqian Lin, Changchun Zhou, Hai Li, Yiran Chen; [FlashFPS: Efficient Farthest Point Sampling for Large-Scale Point Clouds via Pruning and Caching](https://arxiv.org/abs/2604.17720). In ACM/IEEE Design Automation Conference (DAC), 2026.
+<span class="pub-no">[10]</span> <span class="pub-tag"><b>DAC</b> <span>2026</span></span> Yuzhe Fu, Hancheng Ye, **Cong Guo**\*, Junyao Zhang, Qinsi Wang, Yueqian Lin, Changchun Zhou, Hai Li, Yiran Chen; [FlashFPS: Efficient Farthest Point Sampling for Large-Scale Point Clouds via Pruning and Caching](https://arxiv.org/abs/2604.17720). In ACM/IEEE Design Automation Conference (DAC), 2026.
 [![](https://img.shields.io/github/stars/Yuzhe-Fu/FlashFPS?style=social&label=Code+Stars)](https://github.com/Yuzhe-Fu/FlashFPS)
+{: .pub}
 
-**[11]** ``DAC 2026`` Jiale Xu=, Yi Xiong=, Rui Zhang=, **Cong Guo**\*, Zihan Liu, Yangjie Zhou, Weiming Hu, Hao Wu, Boyu Li, Junping Zhao\*, Minyi Guo, Zongwei Zhu\*, Xuehai Zhou, Jingwen Leng; [eLLM: Elastic Memory Management Framework for Efficient LLM Serving](https://arxiv.org/abs/2506.15155). In ACM/IEEE Design Automation Conference (DAC), 2026.
+<span class="pub-no">[11]</span> <span class="pub-tag"><b>DAC</b> <span>2026</span></span> Jiale Xu=, Yi Xiong=, Rui Zhang=, **Cong Guo**\*, Zihan Liu, Yangjie Zhou, Weiming Hu, Hao Wu, Boyu Li, Junping Zhao\*, Minyi Guo, Zongwei Zhu\*, Xuehai Zhou, Jingwen Leng; [eLLM: Elastic Memory Management Framework for Efficient LLM Serving](https://arxiv.org/abs/2506.15155). In ACM/IEEE Design Automation Conference (DAC), 2026.
+{: .pub}
 
-**[12]** ``ISCA 2025`` **Cong Guo**\*, Chiyue Wei, Jiaming Tang, Bowen Duan, Song Han, Hai Li, Yiran Chen; [Transitive Array: An Efficient GEMM Accelerator with Result Reuse](https://arxiv.org/abs/2504.16339). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2025.
+<span class="pub-no">[12]</span> <span class="pub-tag"><b>ISCA</b> <span>2025</span></span> **Cong Guo**\*, Chiyue Wei, Jiaming Tang, Bowen Duan, Song Han, Hai Li, Yiran Chen; [Transitive Array: An Efficient GEMM Accelerator with Result Reuse](https://arxiv.org/abs/2504.16339). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2025.
+{: .pub}
 
-**[13]** ``ISCA 2025`` Chiyue Wei, Bowen Duan, **Cong Guo**\*, Jingyang Zhang, Qingyue Song, Hai Li, Yiran Chen; [Phi: Leveraging Pattern-based Hierarchical Sparsity for High-Efficiency Spiking Neural Networks](https://arxiv.org/abs/2505.10909). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2025.
+<span class="pub-no">[13]</span> <span class="pub-tag"><b>ISCA</b> <span>2025</span></span> Chiyue Wei, Bowen Duan, **Cong Guo**\*, Jingyang Zhang, Qingyue Song, Hai Li, Yiran Chen; [Phi: Leveraging Pattern-based Hierarchical Sparsity for High-Efficiency Spiking Neural Networks](https://arxiv.org/abs/2505.10909). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2025.
+{: .pub}
 
-**[14]** ``ISCA 2025`` Feng Cheng, **Cong Guo**\*, Chiyue Wei, Junyao Zhang, Changchun Zhou, Edward Hanson, Jiaqi Zhang, Xiaoxiao Liu, Hai Li, Yiran Chen; [Ecco: Improving Memory Bandwidth and Capacity for LLMs via Entropy-aware Cache Compression](https://arxiv.org/abs/2505.06901). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2025.
+<span class="pub-no">[14]</span> <span class="pub-tag"><b>ISCA</b> <span>2025</span></span> Feng Cheng, **Cong Guo**\*, Chiyue Wei, Junyao Zhang, Changchun Zhou, Edward Hanson, Jiaqi Zhang, Xiaoxiao Liu, Hai Li, Yiran Chen; [Ecco: Improving Memory Bandwidth and Capacity for LLMs via Entropy-aware Cache Compression](https://arxiv.org/abs/2505.06901). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2025.
+{: .pub}
 
-**[15]** ``HPCA 2025`` Chiyue Wei, **Cong Guo**\*, Feng Cheng, Shiyu Li, Hao Frank Yang, Hai Li, Yiran Chen; [Prosperity: Accelerating Spiking Neural Networks via Product Sparsity](https://arxiv.org/abs/2503.03379). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025.
+<span class="pub-no">[15]</span> <span class="pub-tag"><b>HPCA</b> <span>2025</span></span> Chiyue Wei, **Cong Guo**\*, Feng Cheng, Shiyu Li, Hao Frank Yang, Hai Li, Yiran Chen; [Prosperity: Accelerating Spiking Neural Networks via Product Sparsity](https://arxiv.org/abs/2503.03379). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025.
 [![](https://img.shields.io/github/stars/dubcyfor3/Prosperity?style=social&label=Code+Stars)](https://github.com/dubcyfor3/Prosperity)
+{: .pub}
 
-**[16]** ``IEEE CAS-M 2025`` **Cong Guo**, Feng Cheng, Zhixu Du, James Kiessling, Jonathan Ku, Shiyu Li, Ziru Li, Mingyuan Ma, Tergel Molom-Ochir, Benjamin Morris, Haoxuan Shan, Jingwei Sun, Yitu Wang, Chiyue Wei, Xueying Wu, Yuhao Wu, Hao Frank Yang, Jingyang Zhang, Junyao Zhang, Qilin Zheng, Guanglei Zhou, Hai Li, Yiran Chen; [A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models](https://ieeexplore.ieee.org/abstract/document/10876858). In IEEE Circuits and Systems Magazine (CAS-M), 2025. 
+<span class="pub-no">[16]</span> <span class="pub-tag"><b>IEEE CAS-M</b> <span>2025</span></span> **Cong Guo**, Feng Cheng, Zhixu Du, James Kiessling, Jonathan Ku, Shiyu Li, Ziru Li, Mingyuan Ma, Tergel Molom-Ochir, Benjamin Morris, Haoxuan Shan, Jingwei Sun, Yitu Wang, Chiyue Wei, Xueying Wu, Yuhao Wu, Hao Frank Yang, Jingyang Zhang, Junyao Zhang, Qilin Zheng, Guanglei Zhou, Hai Li, Yiran Chen; [A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models](https://ieeexplore.ieee.org/abstract/document/10876858). In IEEE Circuits and Systems Magazine (CAS-M), 2025. 
+{: .pub}
 
-**[17]** ``ASPLOS 2024`` **Cong Guo**=, Rui Zhang=, Jiale Xu, Jingwen Leng, Zihan Liu, Ziyu Huang, Minyi Guo, Hao Wu, Shouren Zhao, Junping Zhao, Ke Zhang; [GMLake: Efficient and Transparent GPU Memory Defragmentation for Large-scale DNN Training with Virtual Memory Stitching](https://arxiv.org/abs/2401.08156). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2024. 
+<span class="pub-no">[17]</span> <span class="pub-tag"><b>ASPLOS</b> <span>2024</span></span> **Cong Guo**=, Rui Zhang=, Jiale Xu, Jingwen Leng, Zihan Liu, Ziyu Huang, Minyi Guo, Hao Wu, Shouren Zhao, Junping Zhao, Ke Zhang; [GMLake: Efficient and Transparent GPU Memory Defragmentation for Large-scale DNN Training with Virtual Memory Stitching](https://arxiv.org/abs/2401.08156). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2024. 
+{: .pub}
 
-**[18]** ``IEEE TC 2024`` **Cong Guo**, Fengchen Xue, Jingwen Leng, Yuxian Qiu, Yue Guan, Weihao Cui, Quan Chen, Minyi Guo; [Accelerating Sparse DNNs Based on Tiled GEMM](https://arxiv.org/abs/2402.10876). In IEEE Transactions on Computers (TC), 2024.
+<span class="pub-no">[18]</span> <span class="pub-tag"><b>IEEE TC</b> <span>2024</span></span> **Cong Guo**, Fengchen Xue, Jingwen Leng, Yuxian Qiu, Yue Guan, Weihao Cui, Quan Chen, Minyi Guo; [Accelerating Sparse DNNs Based on Tiled GEMM](https://arxiv.org/abs/2402.10876). In IEEE Transactions on Computers (TC), 2024.
+{: .pub}
 
-**[19]** ``ISCA 2023`` **Cong Guo**=, Jiaming Tang=, Weiming Hu, Jingwen Leng, Chen Zhang, Fan Yang, Yunxin Liu, Minyi Guo, Yuhao Zhu; [OliVe: Accelerating Large Language Models via Hardware-Friendly Outlier-Victim Pair Quantization](https://arxiv.org/abs/2304.07493). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2023. 
+<span class="pub-no">[19]</span> <span class="pub-tag"><b>ISCA</b> <span>2023</span></span> **Cong Guo**=, Jiaming Tang=, Weiming Hu, Jingwen Leng, Chen Zhang, Fan Yang, Yunxin Liu, Minyi Guo, Yuhao Zhu; [OliVe: Accelerating Large Language Models via Hardware-Friendly Outlier-Victim Pair Quantization](https://arxiv.org/abs/2304.07493). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2023. 
 [![](https://img.shields.io/github/stars/clevercool/ANT-Quantization?style=social&label=Code+Stars)](https://github.com/clevercool/ANT-Quantization)
+{: .pub}
 
-**[20]** ``MICRO 2022`` **Cong Guo**, Chen Zhang, Jingwen Leng, Zihan Liu, Fan Yang, Yunxin Liu, Minyi Guo, Yuhao Zhu; [ANT: Exploiting Adaptive Numerical Data Type for Low-bit Deep Neural Network Quantization](https://arxiv.org/abs/2208.14286). In IEEE/ACM International Symposium on Microarchitecture (MICRO), 2022. [![](https://img.shields.io/github/stars/clevercool/ANT-Quantization?style=social&label=Code+Stars)](https://github.com/clevercool/ANT-Quantization) <span style="color:red">(2022 IEEE Micro Top Picks Honorable Mention)</span> 
+<span class="pub-no">[20]</span> <span class="pub-tag"><b>MICRO</b> <span>2022</span></span> **Cong Guo**, Chen Zhang, Jingwen Leng, Zihan Liu, Fan Yang, Yunxin Liu, Minyi Guo, Yuhao Zhu; [ANT: Exploiting Adaptive Numerical Data Type for Low-bit Deep Neural Network Quantization](https://arxiv.org/abs/2208.14286). In IEEE/ACM International Symposium on Microarchitecture (MICRO), 2022. [![](https://img.shields.io/github/stars/clevercool/ANT-Quantization?style=social&label=Code+Stars)](https://github.com/clevercool/ANT-Quantization) <span style="color:red">(2022 IEEE Micro Top Picks Honorable Mention)</span> 
+{: .pub}
 
-**[21]** ``ICLR 2022`` **Cong Guo**, Yuxian Qiu, Jingwen Leng, Xiaotian Gao, Chen Zhang, Yunxin Liu, Fan Yang, Yuhao Zhu, Minyi Guo; [SQuant: On-the-Fly Data-Free Quantization via Diagonal Hessian Approximation](https://arxiv.org/abs/2202.07471). In International Conference on Learning Representations (ICLR), 2022. [![](https://img.shields.io/github/stars/clevercool/SQuant?style=social&label=Code+Stars)](https://github.com/clevercool/SQuant)
+<span class="pub-no">[21]</span> <span class="pub-tag"><b>ICLR</b> <span>2022</span></span> **Cong Guo**, Yuxian Qiu, Jingwen Leng, Xiaotian Gao, Chen Zhang, Yunxin Liu, Fan Yang, Yuhao Zhu, Minyi Guo; [SQuant: On-the-Fly Data-Free Quantization via Diagonal Hessian Approximation](https://arxiv.org/abs/2202.07471). In International Conference on Learning Representations (ICLR), 2022. [![](https://img.shields.io/github/stars/clevercool/SQuant?style=social&label=Code+Stars)](https://github.com/clevercool/SQuant)
+{: .pub}
 
-**[22]** ``ICCD 2022`` **Cong Guo**, Yuxian Qiu, Jingwen Leng, Chen Zhang, Ying Cao, Quanlu Zhang, Yunxin Liu, Fan Yang, Minyi Guo; [Nesting Forward Automatic Differentiation for Memory-Efficient Deep Neural Network Training](https://arxiv.org/abs/2209.10778). In IEEE International Conference on Computer Design (ICCD), 2022. 
+<span class="pub-no">[22]</span> <span class="pub-tag"><b>ICCD</b> <span>2022</span></span> **Cong Guo**, Yuxian Qiu, Jingwen Leng, Chen Zhang, Ying Cao, Quanlu Zhang, Yunxin Liu, Fan Yang, Minyi Guo; [Nesting Forward Automatic Differentiation for Memory-Efficient Deep Neural Network Training](https://arxiv.org/abs/2209.10778). In IEEE International Conference on Computer Design (ICCD), 2022. 
+{: .pub}
 
-**[23]** ``SC 2020`` **Cong Guo**, Bo Yang Hsueh, Jingwen Leng, Yuxian Qiu, Yue Guan, Zehuan Wang, Xiaoying Jia, Xipeng Li, Minyi Guo, Yuhao Zhu; [Accelerating Sparse DNN Models without Hardware-Support via Tile-Wise Sparsity](https://arxiv.org/abs/2008.13006). In International Conference for High Performance Computing, Networking, Storage and Analysis (SC), 2020.  [![](https://img.shields.io/github/stars/clevercool/TileSparsity?style=social&label=Code+Stars)](https://github.com/clevercool/TileSparsity)
+<span class="pub-no">[23]</span> <span class="pub-tag"><b>SC</b> <span>2020</span></span> **Cong Guo**, Bo Yang Hsueh, Jingwen Leng, Yuxian Qiu, Yue Guan, Zehuan Wang, Xiaoying Jia, Xipeng Li, Minyi Guo, Yuhao Zhu; [Accelerating Sparse DNN Models without Hardware-Support via Tile-Wise Sparsity](https://arxiv.org/abs/2008.13006). In International Conference for High Performance Computing, Networking, Storage and Analysis (SC), 2020.  [![](https://img.shields.io/github/stars/clevercool/TileSparsity?style=social&label=Code+Stars)](https://github.com/clevercool/TileSparsity)
+{: .pub}
 
-**[24]** ``DAC 2020`` **Cong Guo**, Yangjie Zhou, Jingwen Leng, Yuhao Zhu, Zidong Du, Quan Chen, Chao Li, Bin Yao, Minyi Guo; [Balancing Efficiency and Flexibility for DNN Acceleration via Temporal GPU-Systolic Array Integration](https://arxiv.org/abs/2002.08326). In ACM/IEEE Design Automation Conference (DAC), 2020.
+<span class="pub-no">[24]</span> <span class="pub-tag"><b>DAC</b> <span>2020</span></span> **Cong Guo**, Yangjie Zhou, Jingwen Leng, Yuhao Zhu, Zidong Du, Quan Chen, Chao Li, Bin Yao, Minyi Guo; [Balancing Efficiency and Flexibility for DNN Acceleration via Temporal GPU-Systolic Array Integration](https://arxiv.org/abs/2002.08326). In ACM/IEEE Design Automation Conference (DAC), 2020.
+{: .pub}
 
 ## Collaborative Publications
 
-**[25]** ``HPCA 2027`` Baijun Zhou, Yintao He, Chenyi Wang, **Cong Guo**, Feng Cheng, Hai Li, Yiran Chen; DyCache: An Adaptive Context-State Cache for Dynamic Sparse LLM Inference. In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027.
+<span class="pub-no">[25]</span> <span class="pub-tag"><b>HPCA</b> <span>2027</span></span> Baijun Zhou, Yintao He, Chenyi Wang, **Cong Guo**, Feng Cheng, Hai Li, Yiran Chen; DyCache: An Adaptive Context-State Cache for Dynamic Sparse LLM Inference. In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027.
+{: .pub}
 
-**[26]** ``HPCA 2027`` Weiming Hu, Zihan Zhang, Zihan Liu, Yangjie Zhou, Yu Feng, Shixuan Sun, Haoyan Zhang, **Cong Guo**, Jinyang Liu, Ning Liu, Jing Yang, Yun Lin, Jin Song Dong, Minyi Guo, Jingwen Leng; Emulating Tensor-Core Numerics for Reproducible Low-Bit LLM Inference. In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027.
+<span class="pub-no">[26]</span> <span class="pub-tag"><b>HPCA</b> <span>2027</span></span> Weiming Hu, Zihan Zhang, Zihan Liu, Yangjie Zhou, Yu Feng, Shixuan Sun, Haoyan Zhang, **Cong Guo**, Jinyang Liu, Ning Liu, Jing Yang, Yun Lin, Jin Song Dong, Minyi Guo, Jingwen Leng; Emulating Tensor-Core Numerics for Reproducible Low-Bit LLM Inference. In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027.
+{: .pub}
 
-**[27]** ``PPoPP 2027`` Yangjie Zhou, Yilu Huang, Xing Ma, Zihan Liu, Weiming Hu, Yibo Liu, Weihao Cui, **Cong Guo**, Jingwen Leng, Yun Lin, Yu Feng, Ning Liu, Minyi Guo, Jin Song Dong; EvoDLM: A Denoising-State-Aware Framework for High-Performance Diffusion Language Models. In ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (PPoPP), 2027.
+<span class="pub-no">[27]</span> <span class="pub-tag"><b>PPoPP</b> <span>2027</span></span> Yangjie Zhou, Yilu Huang, Xing Ma, Zihan Liu, Weiming Hu, Yibo Liu, Weihao Cui, **Cong Guo**, Jingwen Leng, Yun Lin, Yu Feng, Ning Liu, Minyi Guo, Jin Song Dong; EvoDLM: A Denoising-State-Aware Framework for High-Performance Diffusion Language Models. In ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (PPoPP), 2027.
+{: .pub}
 
-**[28]** ``IEEE TC`` Yitu Wang, Minxue Tang, Hanqiu Chen, Shiyu Li, Yiqu Liu, Qilin Zheng, **Cong Guo**, Jingwei Sun, Andrew Chang, Cong (Callie) Hao, Hai Li, Yiran Chen; FedRepre: An Efficient and Scalable Federated Learning Framework with Client Representative Mechanism and Specialized Server Architecture. In IEEE Transactions on Computers (TC), to appear.
+<span class="pub-no">[28]</span> <span class="pub-tag"><b>IEEE TC</b></span> Yitu Wang, Minxue Tang, Hanqiu Chen, Shiyu Li, Yiqu Liu, Qilin Zheng, **Cong Guo**, Jingwei Sun, Andrew Chang, Cong (Callie) Hao, Hai Li, Yiran Chen; FedRepre: An Efficient and Scalable Federated Learning Framework with Client Representative Mechanism and Specialized Server Architecture. In IEEE Transactions on Computers (TC), to appear.
+{: .pub}
 
-**[29]** ``ASPLOS 2026`` Weiming Hu, Zihan Zhang, Haoyan Zhang, Chen Zhang, **Cong Guo**, Yu Feng, Tianchi Hu, Guanglin Li, Guipeng Hu, Junsong Wang, Jingwen Leng; [M2XFP: A Metadata-Augmented Microscaling Data Format for Efficient Low-bit Quantization](https://arxiv.org/abs/2601.19213). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2026. <span style="color:red">(Best Paper Nomination)</span>
+<span class="pub-no">[29]</span> <span class="pub-tag"><b>ASPLOS</b> <span>2026</span></span> Weiming Hu, Zihan Zhang, Haoyan Zhang, Chen Zhang, **Cong Guo**, Yu Feng, Tianchi Hu, Guanglin Li, Guipeng Hu, Junsong Wang, Jingwen Leng; [M2XFP: A Metadata-Augmented Microscaling Data Format for Efficient Low-bit Quantization](https://arxiv.org/abs/2601.19213). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2026. <span style="color:red">(Best Paper Nomination)</span>
+{: .pub}
 
-**[30]** ``GLSVLSI 2026`` Haoxuan Shan, Chiyue Wei, **Cong Guo**, Yuzhe Fu, Tian Liang, Hai Li, Yiran Chen; Frame Skipping Architecture for Video-Language Model Acceleration. In Great Lakes Symposium on VLSI (GLSVLSI), 2026.
+<span class="pub-no">[30]</span> <span class="pub-tag"><b>GLSVLSI</b> <span>2026</span></span> Haoxuan Shan, Chiyue Wei, **Cong Guo**, Yuzhe Fu, Tian Liang, Hai Li, Yiran Chen; Frame Skipping Architecture for Video-Language Model Acceleration. In Great Lakes Symposium on VLSI (GLSVLSI), 2026.
+{: .pub}
 
-**[31]** ``IEEE TCAS-I 2026`` Tergel Molom-Ochir, Benjamin F. Morris, Mark Horton, Chiyue Wei, **Cong Guo**, Brady Taylor, Peter Liu, Shan X. Wang, Deliang Fan, Hai Li, Yiran Chen; CAMformer: Binary Associative Memory Is All You Need. In IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I), 2026.
+<span class="pub-no">[31]</span> <span class="pub-tag"><b>IEEE TCAS-I</b> <span>2026</span></span> Tergel Molom-Ochir, Benjamin F. Morris, Mark Horton, Chiyue Wei, **Cong Guo**, Brady Taylor, Peter Liu, Shan X. Wang, Deliang Fan, Hai Li, Yiran Chen; CAMformer: Binary Associative Memory Is All You Need. In IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I), 2026.
+{: .pub}
 
-**[32]** ``IEEE TCAD 2026`` Yangjie Zhou, Zhihui Zhang, Shuwen Lu, **Cong Guo**, Jingwen Leng, Feng Zhang, Yufei Ma, Yun Liang, Minyi Guo; [A Full-Stack Framework for GNN Acceleration via Partition-Compiler-Architecture Co-Design](https://ieeexplore.ieee.org/document/11165431). In IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2026.
+<span class="pub-no">[32]</span> <span class="pub-tag"><b>IEEE TCAD</b> <span>2026</span></span> Yangjie Zhou, Zhihui Zhang, Shuwen Lu, **Cong Guo**, Jingwen Leng, Feng Zhang, Yufei Ma, Yun Liang, Minyi Guo; [A Full-Stack Framework for GNN Acceleration via Partition-Compiler-Architecture Co-Design](https://ieeexplore.ieee.org/document/11165431). In IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2026.
+{: .pub}
 
-**[33]** ``SC 2025`` Yangjie Zhou, Honglin Zhu, Qian Qiu, Weihao Cui, Zihan Liu, Peng Chen, Mohamed Wahib, **Cong Guo**, Siyuan Feng, Jintao Meng, Haidong Lan, Jingwen Leng, Yun Lin, Jin Song Dong, Wenxi Zhu, Minwen Deng; [A Sample-Free Compilation Framework for Efficient Dynamic Tensor Computation](https://dl.acm.org/doi/10.1145/3712285.3759779). In International Conference for High Performance Computing, Networking, Storage and Analysis (SC), 2025.
+<span class="pub-no">[33]</span> <span class="pub-tag"><b>SC</b> <span>2025</span></span> Yangjie Zhou, Honglin Zhu, Qian Qiu, Weihao Cui, Zihan Liu, Peng Chen, Mohamed Wahib, **Cong Guo**, Siyuan Feng, Jintao Meng, Haidong Lan, Jingwen Leng, Yun Lin, Jin Song Dong, Wenxi Zhu, Minwen Deng; [A Sample-Free Compilation Framework for Efficient Dynamic Tensor Computation](https://dl.acm.org/doi/10.1145/3712285.3759779). In International Conference for High Performance Computing, Networking, Storage and Analysis (SC), 2025.
+{: .pub}
 
-**[34]** ``HPCA 2025`` Zihan Liu, Xinhao Luo, Junxian Guo, Wentao Ni, Yangjie Zhou, Yue Guan, **Cong Guo**, Weihao Cui, Yu Feng, Minyi Guo, Yuhao Zhu, Minjia Zhang, Chen Jin, Jingwen Leng; [VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference](https://arxiv.org/abs/2503.02236). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025. 
+<span class="pub-no">[34]</span> <span class="pub-tag"><b>HPCA</b> <span>2025</span></span> Zihan Liu, Xinhao Luo, Junxian Guo, Wentao Ni, Yangjie Zhou, Yue Guan, **Cong Guo**, Weihao Cui, Yu Feng, Minyi Guo, Yuhao Zhu, Minjia Zhang, Chen Jin, Jingwen Leng; [VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference](https://arxiv.org/abs/2503.02236). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025. 
+{: .pub}
 
-**[35]** ``HPCA 2025`` Weiming Hu, Haoyan Zhang, **Cong Guo**, Yu Feng, Renyang Guan, Zhendong Hua, Zihan Liu, Yue Guan, Minyi Guo, Jingwen Leng; [MANT: Efficient Low-bit Group Quantization for LLMs via Mathematically Adaptive Numerical Type](https://arxiv.org/abs/2502.18755). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025.
+<span class="pub-no">[35]</span> <span class="pub-tag"><b>HPCA</b> <span>2025</span></span> Weiming Hu, Haoyan Zhang, **Cong Guo**, Yu Feng, Renyang Guan, Zhendong Hua, Zihan Liu, Yue Guan, Minyi Guo, Jingwen Leng; [MANT: Efficient Low-bit Group Quantization for LLMs via Mathematically Adaptive Numerical Type](https://arxiv.org/abs/2502.18755). In IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2025.
+{: .pub}
 
-**[36]** ``ICCV 2025`` Linshen Liu, Boyan Su, Junyue Jiang, Guanlin Wu, **Cong Guo**, Ceyu Xu, Hao Frank Yang; [Towards Accurate and Efficient 3D Object Detection for Autonomous Driving: A Mixture of Experts Computing System on Edge](https://arxiv.org/abs/2507.04123). In IEEE/CVF International Conference on Computer Vision (ICCV), 2025.
+<span class="pub-no">[36]</span> <span class="pub-tag"><b>ICCV</b> <span>2025</span></span> Linshen Liu, Boyan Su, Junyue Jiang, Guanlin Wu, **Cong Guo**, Ceyu Xu, Hao Frank Yang; [Towards Accurate and Efficient 3D Object Detection for Autonomous Driving: A Mixture of Experts Computing System on Edge](https://arxiv.org/abs/2507.04123). In IEEE/CVF International Conference on Computer Vision (ICCV), 2025.
+{: .pub}
 
-**[37]** ``ACM TACO 2025`` Zihan Liu, Wentao Ni, Jingwen Leng, Yu Feng, **Cong Guo**, Quan Chen, Chao Li, Minyi Guo, Yufei Ma, Feng Zhang, Yun Liang; JUNO++: Optimizing ANNS and Enabling Efficient Sparse Attention in LLM via Ray Tracing Core. In ACM Transactions on Architecture and Code Optimization (TACO), 2025.
+<span class="pub-no">[37]</span> <span class="pub-tag"><b>ACM TACO</b> <span>2025</span></span> Zihan Liu, Wentao Ni, Jingwen Leng, Yu Feng, **Cong Guo**, Quan Chen, Chao Li, Minyi Guo, Yufei Ma, Feng Zhang, Yun Liang; JUNO++: Optimizing ANNS and Enabling Efficient Sparse Attention in LLM via Ray Tracing Core. In ACM Transactions on Architecture and Code Optimization (TACO), 2025.
+{: .pub}
 
-**[38]** ``IEEE D&T 2025`` Yiran Chen, **Cong Guo**, Yintao He, Mingyuan Ma, Tergel Molom-Ochir, Nicky Ramos, Haoxuan Shan, Chiyue Wei, Hai Li; Circuits to Systems: Co-Designing Efficient AI Hardware. In IEEE Design & Test (D&T), 2025.
+<span class="pub-no">[38]</span> <span class="pub-tag"><b>IEEE D&amp;T</b> <span>2025</span></span> Yiran Chen, **Cong Guo**, Yintao He, Mingyuan Ma, Tergel Molom-Ochir, Nicky Ramos, Haoxuan Shan, Chiyue Wei, Hai Li; Circuits to Systems: Co-Designing Efficient AI Hardware. In IEEE Design & Test (D&T), 2025.
+{: .pub}
 
-**[39]** ``AISE 2025`` Haoxuan Shan, Chiyue Wei, Xiaoxuan Yang, **Cong Guo**, Hai Li, Yiran Chen; Neuromorphic Computing in the Era of Large Models. In Artificial Intelligence Science and Engineering, 2025.
+<span class="pub-no">[39]</span> <span class="pub-tag"><b>AISE</b> <span>2025</span></span> Haoxuan Shan, Chiyue Wei, Xiaoxuan Yang, **Cong Guo**, Hai Li, Yiran Chen; Neuromorphic Computing in the Era of Large Models. In Artificial Intelligence Science and Engineering, 2025.
+{: .pub}
 
-**[40]** ``IEEE TC 2025`` Chen Zhang, Yang Wang, Zhiqiang Xie, **Cong Guo**, Yunxin Liu, Jingwen Leng, Zhigang Ji, Yuan Xie, Ru Huang; [DSTC: Dual-Side Sparse Tensor Core for DNNs Acceleration on Modern GPU Architectures](https://ieeexplore.ieee.org/abstract/document/10709841). In IEEE Transactions on Computers (TC), 2024.
+<span class="pub-no">[40]</span> <span class="pub-tag"><b>IEEE TC</b> <span>2025</span></span> Chen Zhang, Yang Wang, Zhiqiang Xie, **Cong Guo**, Yunxin Liu, Jingwen Leng, Zhigang Ji, Yuan Xie, Ru Huang; [DSTC: Dual-Side Sparse Tensor Core for DNNs Acceleration on Modern GPU Architectures](https://ieeexplore.ieee.org/abstract/document/10709841). In IEEE Transactions on Computers (TC), 2025.
+{: .pub}
 
-**[41]** ``ASPLOS 2024`` Zihan Liu, Wentao Ni, Jingwen Leng, Yu Feng, **Cong Guo**, Quan Chen, Chao Li, Minyi Guo, Yuhao Zhu; [JUNO: Optimizing High-Dimensional Approximate Nearest Neighbour Search with Sparsity-Aware Algorithm and Ray-Tracing Core Mapping](https://arxiv.org/abs/2312.01712). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2024. 
+<span class="pub-no">[41]</span> <span class="pub-tag"><b>ASPLOS</b> <span>2024</span></span> Zihan Liu, Wentao Ni, Jingwen Leng, Yu Feng, **Cong Guo**, Quan Chen, Chao Li, Minyi Guo, Yuhao Zhu; [JUNO: Optimizing High-Dimensional Approximate Nearest Neighbour Search with Sparsity-Aware Algorithm and Ray-Tracing Core Mapping](https://arxiv.org/abs/2312.01712). In ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2024. 
+{: .pub}
 
-**[42]** ``CF 2023`` Yangjie Zhou, Yaoxu Song, Jingwen Leng, Zihan Liu, Weihao Cui, Zhendong Zhang, **Cong Guo**, Quan Chen, Li Li, Minyi Guo; [AdaptGear: Accelerating GNN Training via Adaptive Subgraph-Level Kernels on GPUs](https://arxiv.org/abs/2305.17408). In ACM International Conference on Computing Frontiers (CF), 2023. 
+<span class="pub-no">[42]</span> <span class="pub-tag"><b>CF</b> <span>2023</span></span> Yangjie Zhou, Yaoxu Song, Jingwen Leng, Zihan Liu, Weihao Cui, Zhendong Zhang, **Cong Guo**, Quan Chen, Li Li, Minyi Guo; [AdaptGear: Accelerating GNN Training via Adaptive Subgraph-Level Kernels on GPUs](https://arxiv.org/abs/2305.17408). In ACM International Conference on Computing Frontiers (CF), 2023. 
+{: .pub}
 
-**[43]** ``MSN 2022`` Mustafa Tarik Sanic, **Cong Guo**, Jingwen Leng, Minyi Guo, Weiyin Ma; [Towards Reliable AI Applications via Algorithm-Based Fault Tolerance on NVDLA](https://www.computer.org/csdl/proceedings-article/msn/2022/645700a736/1LUtObKmgko). In International Conference on Mobility, Sensing and Networking (MSN), 2022. <span style="color:red">(Best Paper Award)</span>
+<span class="pub-no">[43]</span> <span class="pub-tag"><b>MSN</b> <span>2022</span></span> Mustafa Tarik Sanic, **Cong Guo**, Jingwen Leng, Minyi Guo, Weiyin Ma; [Towards Reliable AI Applications via Algorithm-Based Fault Tolerance on NVDLA](https://www.computer.org/csdl/proceedings-article/msn/2022/645700a736/1LUtObKmgko). In International Conference on Mobility, Sensing and Networking (MSN), 2022. <span style="color:red">(Best Paper Award)</span>
+{: .pub}
 
-**[44]** ``IISWC 2021`` Yangjie Zhou, Mengtian Yang, **Cong Guo**, Jingwen Leng, Yun Liang, Quan Chen, Minyi Guo, Yuhao Zhu; [Characterizing and Demystifying the Implicit Convolution Algorithm on Commercial Matrix-Multiplication Accelerators](https://arxiv.org/abs/2110.03901). In IEEE International Symposium on Workload Characterization (IISWC), 2021.
+<span class="pub-no">[44]</span> <span class="pub-tag"><b>IISWC</b> <span>2021</span></span> Yangjie Zhou, Mengtian Yang, **Cong Guo**, Jingwen Leng, Yun Liang, Quan Chen, Minyi Guo, Yuhao Zhu; [Characterizing and Demystifying the Implicit Convolution Algorithm on Commercial Matrix-Multiplication Accelerators](https://arxiv.org/abs/2110.03901). In IEEE International Symposium on Workload Characterization (IISWC), 2021.
+{: .pub}
 
-**[45]** ``ISCA 2021`` Yang Wang, Chen Zhang, Zhiqiang Xie, **Cong Guo**, Yunxin Liu, Jingwen Leng; [Dual-side Sparse Tensor Core](https://arxiv.org/abs/2105.09564). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2021. 
+<span class="pub-no">[45]</span> <span class="pub-tag"><b>ISCA</b> <span>2021</span></span> Yang Wang, Chen Zhang, Zhiqiang Xie, **Cong Guo**, Yunxin Liu, Jingwen Leng; [Dual-side Sparse Tensor Core](https://arxiv.org/abs/2105.09564). In ACM/IEEE International Symposium on Computer Architecture (ISCA), 2021. 
+{: .pub}
 
-**[46]** ``CVPR 2019`` Yuxian Qiu, Jingwen Leng, **Cong Guo**, Quan Chen, Chao Li, Minyi Guo, Yuhao Zhu; [Adversarial Defense Through Network Profiling Based Path Extraction](https://openaccess.thecvf.com/content_CVPR_2019/html/Qiu_Adversarial_Defense_Through_Network_Profiling_Based_Path_Extraction_CVPR_2019_paper.html). In IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2019.
+<span class="pub-no">[46]</span> <span class="pub-tag"><b>CVPR</b> <span>2019</span></span> Yuxian Qiu, Jingwen Leng, **Cong Guo**, Quan Chen, Chao Li, Minyi Guo, Yuhao Zhu; [Adversarial Defense Through Network Profiling Based Path Extraction](https://openaccess.thecvf.com/content_CVPR_2019/html/Qiu_Adversarial_Defense_Through_Network_Profiling_Based_Path_Extraction_CVPR_2019_paper.html). In IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2019.
+{: .pub}
 
 <!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
